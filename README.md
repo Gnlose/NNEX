@@ -42,6 +42,9 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.6.1** *(Tinh gọn Chống trễ thông báo 1 nút bấm & Bỏ Khóa Đa nhiệm rườm rà)*:
+  - **Gộp thành 1 nút duy nhất (`⚡ Chẩn đoán & Fix Thông báo 1 Nhấn`)**: bỏ hết các hàng nút thừa gây rối mắt trên màn *Chống trễ thông báo*, gom toàn bộ *Khiên giữ nền · Chọn app Fix · Test vuốt · GCM gốc · Công tắc 0-ADB* vào 1 ngăn *"Tùy chọn & Chi tiết nâng cao"* thu gọn gọn gàng.
+  - **Xóa bỏ hoàn toàn mục *Khóa Đa nhiệm*** trên toàn app (Trang chủ, Thiết lập 5 bước, Cấp quyền, Chống trễ thông báo & Automation) để luồng thiết lập nhanh, sạch và không báo thiếu thừa.
 - **v1.6.0** *(Sức khỏe Pin thật + Test Phần cứng, Fix Thư viện/Thời tiết/Lịch, Chống reset Theme đa tầng, Tự đổi Hz Game, Gỡ rác theo ROM + Kho App SHA-256, Lối tắt Icon & Tự giữ nền app mới 0 ADB)*:
   - **Fix Thông báo 1 Nhấn ADB → Tắt ADB vẫn tự giữ nền app mới**: Khi bạn bật *1 Nhấn* có ADB rồi tắt hẳn ADB, NNEX vẫn tự phát hiện bất kỳ ứng dụng có thông báo/push nào vừa cài mới (`PackageInstallAutoMilletReceiver`) để tự ghi 8 khóa **Millet**, mở khóa ngủ đêm **Immobulus**, gửi **MiPush** & đá **FCM Heartbeat** (0 ADB).
   - **[T1] Đo Sức khỏe Pin thật (SOH% & Chu kỳ sạc) + Phòng Lab Phần cứng & Đẩy bụi loa**: Đọc trực tiếp `% chai pin` Xiaomi (`pc_sec_user0_ui_soh`), chu kỳ sạc, dung lượng thực/gốc, công suất (W), kèm đẩy bụi/nước loa `165–280Hz`, test loa Trái/Phải và 6 bài test Màn hình / Cảm ứng đa điểm / Rung / Mic / Cảm biến / Flash.
