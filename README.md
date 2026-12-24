@@ -42,8 +42,9 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.3.2** *(Tối ưu Xiaomi 17 Pro / HyperOS 1–4)*:
+  - Tự bật Canh nền 24/7 & Millet ngay khi đủ quyền thông báo/pin (**không bắt buộc cấp quyền Micro**).
+  - Hỗ trợ **3 tầng mở cài đặt Pin HyperOS** (`PowerDetailActivity` → `HiddenAppsConfigActivity` → `ApplicationsDetailsActivity`) tương thích đa dòng máy (Xiaomi 17 Pro, Redmi, POCO, MIUI 14 → HyperOS 4).
+  - Tự kiểm tra và cảnh báo nếu máy mới chưa bật **`Gỡ lỗi USB (Cài đặt bảo mật)`**, thêm bảng **4 Khiên giữ nền NNEX** (chạm để bật ngay) & tránh tự thu hồi quyền khi không dùng app.
 - **v1.3.1**:
-  - Thêm **Studio Giao diện & Hiệu ứng**: Tuyết rơi 3 lớp / Hoa anh đào / Sao lấp lánh trên Trang chủ (không gây giật blur Dock), 5 màu nhấn OLED, chế độ Kính Lỏng / AMOLED Đen & chỉnh cường độ rung Haptics.
-  - Thêm **Predictive Back Peek** (Android 14+): vuốt quay lại kéo thẻ bo góc mượt thấy ngay màn hình trước.
-  - Nâng cấp **Tự Cập Nhật OTA**: chọn kênh **Ổn định / Beta**, nhận **Thông báo từ xa** trực tiếp từ GitHub mà không cần cài lại app.
-  - Dọn sạch kênh thông báo thừa cũ & tối ưu bố cục Bento gọn đẹp hơn.
+  - Thêm **Studio Giao diện & Hiệu ứng**, **Predictive Back Peek** (Android 14+), **Kênh Ổn định / Beta**, **Thông báo từ xa** và sửa lỗi tự cập nhật trên `targetSdk = 22`.
