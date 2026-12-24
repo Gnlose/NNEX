@@ -42,6 +42,14 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.6.0** *(Sức khỏe Pin thật + Test Phần cứng, Fix Thư viện/Thời tiết/Lịch, Chống reset Theme đa tầng, Tự đổi Hz Game, Gỡ rác theo ROM + Kho App SHA-256, Lối tắt Icon & Tự giữ nền app mới 0 ADB)*:
+  - **Fix Thông báo 1 Nhấn ADB → Tắt ADB vẫn tự giữ nền app mới**: Khi bạn bật *1 Nhấn* có ADB rồi tắt hẳn ADB, NNEX vẫn tự phát hiện bất kỳ ứng dụng có thông báo/push nào vừa cài mới (`PackageInstallAutoMilletReceiver`) để tự ghi 8 khóa **Millet**, mở khóa ngủ đêm **Immobulus**, gửi **MiPush** & đá **FCM Heartbeat** (0 ADB).
+  - **[T1] Đo Sức khỏe Pin thật (SOH% & Chu kỳ sạc) + Phòng Lab Phần cứng & Đẩy bụi loa**: Đọc trực tiếp `% chai pin` Xiaomi (`pc_sec_user0_ui_soh`), chu kỳ sạc, dung lượng thực/gốc, công suất (W), kèm đẩy bụi/nước loa `165–280Hz`, test loa Trái/Phải và 6 bài test Màn hình / Cảm ứng đa điểm / Rung / Mic / Cảm biến / Flash.
+  - **[T2] Fix Việt hóa sâu 3 app hệ thống**: Thư viện, Thời tiết & Lịch theo đúng đời HyperOS/MIUI + cài APK bản Global trực tiếp.
+  - **[T3] Giữ Theme `.mtz` chống Reset đa tầng**: Bảo vệ qua Static Receiver (`CHECK_TIME_UP`) + Service + Alarm 6h + JobScheduler + Boot.
+  - **[T4] Tự động đổi Tần số quét (Hz) theo từng Game**: Vào game tự bật `90/120/144Hz`, thoát game tự về **LTPO** hoặc **60Hz** (0 ADB, tạm dừng khi tắt màn hình).
+  - **[T5] Dọn app rác chuẩn theo từng đời ROM (HyperOS 3/4, HyperOS 1/2, MIUI 13/14) & Kho App thiết yếu**: Cài nhanh CH Play, Gboard, Chrome, Gmail, Zalo, Android Auto, VNeID + kiểm tra chữ ký **SHA-256** trước khi cài `.apk`.
+  - **[T6] Lối tắt nhấn giữ biểu tượng NNEX**: Nhấn giữ logo ngoài màn hình chính để nhảy thẳng vào *Fix Thông báo*, *Việt hóa Theme*, *An toàn VNeID*, hoặc *ADB 4G/5G*.
 - **v1.5.0** *(ADB 4G/5G cổng 5555, Cấp quyền không văng app trên máy mới, Backup trọn bộ & Giao diện 1 dòng)*:
   - **ADB 4G/5G (`tcpip:5555`)**: kích hoạt 1 chạm trong hộp thoại *Kết nối ADB*, cho phép tắt Wi-Fi dùng **4G/5G** vẫn chạy ADB bình thường (tự ưu tiên cổng `127.0.0.1:5555`, bỏ qua mDNS khi không có Wi-Fi, kèm công tắc tự bật 5555).
   - **Sửa triệt để lỗi bật quyền khi cài lên máy Xiaomi khác**: tách riêng luồng `grantSelfFull()` chạy ngầm không làm HyperOS kill/văng app giữa chừng, tự xóa cờ `REVIEW_REQUIRED` trên `targetSdk = 22`, kiểm tra chéo **2 tầng `checkSelfPermission` + `AppOpsManager`** và mở thẳng trang quyền HyperOS thay cho hộp thoại lặp bị trơ.
