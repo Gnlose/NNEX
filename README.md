@@ -33,15 +33,19 @@
 
 1. Tải tệp **`NNEX_v..._Official.apk`** ở mục **[Releases](https://github.com/Gnlose/NNEX/releases/latest)**.
 2. Mở tệp APK vừa tải → Cấp quyền **"Cho phép cài từ nguồn này"** (Android/HyperOS) để cài đặt.
-3. Mở **NNEX** → làm theo **5 bước Thiết lập nhanh** ngay trên Trang chủ:
-   - Kết nối ADB không dây tự động (hoặc Shizuku) → Fix Thông báo 1 Nhấn → Việt hóa + Theme NNEX → Bật Đảo Động & Circle to Search → Xong!
-4. Khi cần dùng **VNeID / Ngân hàng**, chạm **An toàn VNeID & Bank** (tab Kết nối) để quét & tắt Gỡ lỗi USB chỉ với 1 chạm (quyền nền đã ghi vẫn giữ nguyên).
+3. Mở **NNEX** → làm theo **5 bước Thiết lập trọn bộ** (tự động cấp Full Quyền + Fix TB + Khóa Đa Nhiệm qua ADB chỉ 1 chạm):
+   - Kết nối ADB không dây tự động → Bấm **"⚡ Cấp Full Quyền + Fix TB + Khóa Đa Nhiệm"** → Việt hóa + Theme NNEX → Kiểm tra 5 khiên Offline → Bấm **"🔒 Tắt hẳn ADB & Hoàn tất"** rồi thoát/vuốt app vẫn chạy 24/7!
+4. Khi tắt hẳn ADB cho **VNeID / Ngân hàng** ở Bước 5 (hoặc màn **An toàn VNeID & Bank**), NNEX giữ nguyên chế độ Offline và **không tự bật lại ADB ngầm**.
 5. Khi có bản mới, NNEX sẽ **tự thông báo** hoặc bạn vào tab **Kết nối → 🔄 Cập nhật** để tải về trực tiếp trong app.
 
 ---
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.3.4** *(Cài mới → Bật Full quyền & ADB → Fix hết → Tắt hẳn ADB & Out app vẫn chạy 24/7)*:
+  - **Luồng Thiết lập trọn bộ 5 bước & Nút 1 chạm Bước 1+3**: ngay khi nối ADB có ngay nút **"⚡ Cấp Full Quyền + Fix TB + Khóa Đa Nhiệm"** và bảng **5 Khiên Sẵn Sàng Offline**.
+  - **Tắt hẳn ADB & Trợ năng chuẩn VNeID**: tắt đúng thứ tự `development_settings_enabled` → `adb_enabled` → `adb_wifi_enabled` (không bị rớt socket giữa chừng), dọn sạch Trợ năng NNEX và **cấm tự bật lại ADB ngầm** trong nền sau khi đã tắt.
+  - **Cấp Full Quyền NNEX trọn gói qua ADB**: khóa đầy đủ `WRITE_SECURE_SETTINGS`, `AppOps` giữ nền & HyperOS, `NotificationListener`, ghim Google Assistant CTS, khóa Đa nhiệm NNEX và bật Canh TB 24/7 bền vững sau khi tắt ADB / vuốt app.
 - **v1.3.3** *(Chống vuốt mất thông báo & Kiểm tra quyền thật 100%)*:
   - Tự động **Khóa ứng dụng trong Đa nhiệm** (`locked_apps` + Remote Lock UI) cho **NNEX, Gmail, Zalo, Messenger, Telegram**, chống HyperOS 3/4 kill app & xóa thông báo khi vuốt đa nhiệm (`SwipeUpClean` / `OneKeyClean`).
   - Xóa sạch toàn bộ trạng thái **"xanh ảo"** trong Cấp quyền NNEX & Cấp quyền 1 chạm: kiểm tra chéo **PowerKeeper + AppOps + Gỡ lỗi USB (Cài đặt bảo mật)** và báo rõ mục chưa xác minh.
