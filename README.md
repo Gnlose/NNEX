@@ -42,6 +42,11 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.4.0** *(Cài máy Xiaomi khác ăn ngay lần đầu 100% — Không cần update đè)*:
+  - **Sửa tận gốc lỗi ghi Millet qua ADB trên máy mới**: tách toàn bộ lệnh cấu hình thành script ngắn (`< 420 bytes/gói`), xóa triệt để tình trạng `adbd` cắt gói lệnh dài khiến lần cài đầu không nổ thông báo.
+  - **Kích hoạt sâu sau Setup (`Deep Activation`) + Bảo vệ vòng 2 sau 15 giây**: tự động quét lại toàn bộ app, ép nối lại Google GMS & Đảo Động, đá 2 nhịp FCM Heartbeat và chạy kiểm tra vòng 2 sau 15s chống HyperOS ghi đè lại whitelist.
+  - **Bịt thêm 4 lớp HyperOS 3/4 ngầm**: mở khóa Đóng băng ban đêm (`immobulus_mode_switch_restrict`), mở dữ liệu nền (`NetPolicy`), tắt dọn RAM khi khóa màn hình, giữ Wi-Fi khi ngủ, vượt popup Điều khoản Bảo mật trên máy mới và tăng cuộn Khóa Đa nhiệm lên 60 lượt (không hụt Zalo) + hỗ trợ App nhân đôi (`user 999`).
+  - **Pre-flight 4 Đèn + Chọn App cần Fix + Bác sĩ FCM Live + Test vuốt 10s + Chăm sóc app mới tải khi đã tắt ADB**.
 - **v1.3.4** *(Cài mới → Bật Full quyền & ADB → Fix hết → Tắt hẳn ADB & Out app vẫn chạy 24/7)*:
   - **Luồng Thiết lập trọn bộ 5 bước & Nút 1 chạm Bước 1+3**: ngay khi nối ADB có ngay nút **"⚡ Cấp Full Quyền + Fix TB + Khóa Đa Nhiệm"** và bảng **5 Khiên Sẵn Sàng Offline**.
   - **Tắt hẳn ADB & Trợ năng chuẩn VNeID**: tắt đúng thứ tự `development_settings_enabled` → `adb_enabled` → `adb_wifi_enabled` (không bị rớt socket giữa chừng), dọn sạch Trợ năng NNEX và **cấm tự bật lại ADB ngầm** trong nền sau khi đã tắt.
