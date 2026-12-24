@@ -42,6 +42,10 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.3.3** *(Chống vuốt mất thông báo & Kiểm tra quyền thật 100%)*:
+  - Tự động **Khóa ứng dụng trong Đa nhiệm** (`locked_apps` + Remote Lock UI) cho **NNEX, Gmail, Zalo, Messenger, Telegram**, chống HyperOS 3/4 kill app & xóa thông báo khi vuốt đa nhiệm (`SwipeUpClean` / `OneKeyClean`).
+  - Xóa sạch toàn bộ trạng thái **"xanh ảo"** trong Cấp quyền NNEX & Cấp quyền 1 chạm: kiểm tra chéo **PowerKeeper + AppOps + Gỡ lỗi USB (Cài đặt bảo mật)** và báo rõ mục chưa xác minh.
+  - Bổ sung quyền `WRITE_SYNC_SETTINGS` giúp tự bật **Đồng bộ tự động (Auto-Sync)** cho Gmail khi chạy Fix Thông Báo 1 Nhấn.
 - **v1.3.2** *(Tối ưu Xiaomi 17 Pro / HyperOS 1–4)*:
   - Tự bật Canh nền 24/7 & Millet ngay khi đủ quyền thông báo/pin (**không bắt buộc cấp quyền Micro**).
   - Hỗ trợ **3 tầng mở cài đặt Pin HyperOS** (`PowerDetailActivity` → `HiddenAppsConfigActivity` → `ApplicationsDetailsActivity`) tương thích đa dòng máy (Xiaomi 17 Pro, Redmi, POCO, MIUI 14 → HyperOS 4).
