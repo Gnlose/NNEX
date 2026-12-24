@@ -42,6 +42,11 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.5.0** *(ADB 4G/5G cổng 5555, Cấp quyền không văng app trên máy mới, Backup trọn bộ & Giao diện 1 dòng)*:
+  - **ADB 4G/5G (`tcpip:5555`)**: kích hoạt 1 chạm trong hộp thoại *Kết nối ADB*, cho phép tắt Wi-Fi dùng **4G/5G** vẫn chạy ADB bình thường (tự ưu tiên cổng `127.0.0.1:5555`, bỏ qua mDNS khi không có Wi-Fi, kèm công tắc tự bật 5555).
+  - **Sửa triệt để lỗi bật quyền khi cài lên máy Xiaomi khác**: tách riêng luồng `grantSelfFull()` chạy ngầm không làm HyperOS kill/văng app giữa chừng, tự xóa cờ `REVIEW_REQUIRED` trên `targetSdk = 22`, kiểm tra chéo **2 tầng `checkSelfPermission` + `AppOpsManager`** và mở thẳng trang quyền HyperOS thay cho hộp thoại lặp bị trơ.
+  - **Tinh gọn Welcome & Khóa bấm mù**: hướng dẫn vào thẳng Thiết lập ADB 1 chạm (tránh kẹt *Cài đặt bị hạn chế*) và cảnh báo ngay nếu *Gỡ lỗi USB (Cài đặt bảo mật)* đang tắt trong Cấp quyền 1 chạm.
+  - **Backup v2 trọn bộ** (thêm Studio Kính Lỏng, Accent OLED, CTS, Theme & Setup), nâng cấp **Khôi phục OTA 1 chạm**, **Thanh Sức khỏe 1 dòng** trên Trang chủ, **công tắc nhắc App mới**, và rút Splash mở app nhanh gấp đôi.
 - **v1.4.0** *(Cài máy Xiaomi khác ăn ngay lần đầu 100% — Không cần update đè)*:
   - **Sửa tận gốc lỗi ghi Millet qua ADB trên máy mới**: tách toàn bộ lệnh cấu hình thành script ngắn (`< 420 bytes/gói`), xóa triệt để tình trạng `adbd` cắt gói lệnh dài khiến lần cài đầu không nổ thông báo.
   - **Kích hoạt sâu sau Setup (`Deep Activation`) + Bảo vệ vòng 2 sau 15 giây**: tự động quét lại toàn bộ app, ép nối lại Google GMS & Đảo Động, đá 2 nhịp FCM Heartbeat và chạy kiểm tra vòng 2 sau 15s chống HyperOS ghi đè lại whitelist.
