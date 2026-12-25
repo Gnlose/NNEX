@@ -2,7 +2,7 @@
 
 # 🏝️ NNEX — Trợ Lý Toàn Diện Cho Xiaomi HyperOS Nội Địa
 
-**Việt hóa toàn máy · Fix HyperOS 5-in-1 (Gọi Zalo · GPS · Auto · Mở Link · Đồng hồ) · Đảo Đặt xe & Shopee/TikTok 2 cánh · Lưu thẳng Ảnh iPhone 0 Mạng · 24 Widgets Aurora**
+**Việt hóa toàn máy · Đảo Động Tạm dừng/Đếm tiếp + Hẹn giờ & Lịch họp · Dịch cuộn 0.1s biên mềm · Bật Thông báo nổi 1 chạm · Ghi chú Giọng nói Offline 🎙️ · Fix HyperOS 5-in-1**
 
 [![Latest Release](https://img.shields.io/github/v/release/Gnlose/NNEX?style=for-the-badge&color=00E676&label=Phi%C3%AAn%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t)](https://github.com/Gnlose/NNEX/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%20--%2017%20(arm64--v8a)-0084FF?style=for-the-badge)](https://github.com/Gnlose/NNEX/releases/latest)
@@ -18,15 +18,15 @@
 
 | Nhóm | Tính năng chính |
 | :--- | :--- |
-| 🏝️ **Đảo Động HyperIsland (Chạm là giữ)** | Promoted Ongoing quanh camera nốt ruồi, trả lời tin nhắn ngay trên đảo, OTP 1 chạm, biến động số dư, **Đặt xe Xanh SM / Be / Grab** & **Giao hàng Shopee / TikTok Shop / Lazada / GHN / GHTK / Viettel Post 2 cánh cân đối**, pin tai nghe 3D & **chạm vào Đảo là giữ mở vĩnh viễn**. |
-| 🔔 **Fix Thông Báo 1 Nhấn & Cấp Quyền** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng** (tự đánh thức ADB không dây, tự thêm Millet/MiPush & công tắc **Tự tắt ADB & Thoát app** cho VNeID). |
+| 🏝️ **Đảo Động HyperIsland Pro v3** | Promoted Ongoing 2 cánh quanh camera nốt ruồi: tin nhắn, OTP, Bank, Đặt xe Xanh SM/Be/Grab, Giao hàng Shopee/TikTok, **Đếm ngược / Bấm giờ + Hẹn giờ nhanh (`1p/3p/5p/15p`) & Lịch họp sắp tới**, pin tai nghe 3D & **cơ chế Tạm dừng đếm khi chạm mở popup — vuốt thu lên đếm tiếp đúng số giây còn lại**. |
+| 🔔 **Fix TB 1 Nhấn · Full Quyền & TB Nổi** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng**: có nút **`🔔 Nổi`** ngay kế bên nút **Cấp Full Quyền 1 Nhấn** của từng app, nút **`🔔 DS TB Nổi`** tổng HyperOS, tự đánh thức ADB không dây & công tắc **Tự tắt ADB & Thoát app** cho VNeID. |
 | 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
 | 📡 **Chia Sẻ Du Lịch (Lưới Ảnh & Lưu Album iOS)** | Gửi **Ảnh & Video Gốc 100%** qua **Trạm Wi-Fi Du Lịch 0 mạng** (2 mã QR); trang Web trên iPhone có **Lưới ảnh/video thu nhỏ (Thumbnail Grid)** kèm nút **📲 Lưu thẳng vào Album Ảnh iPhone** 1 chạm. |
-| ⭕ **Circle to Search & Dịch Cuộn Aurora** | Giao diện Kính Lỏng Aurora đồng bộ, đè giữ cạnh đáy mở Google Circle to Search + Dịch cuộn mọi ngôn ngữ (chỉ 1 dấu `✕` góc phải) + kiểm tra trực tiếp Trợ lý Google. |
+| ⭕ **Circle to Search & Dịch Cuộn v2 (0.1s)** | Giao diện Kính Lỏng Aurora, đè giữ cạnh đáy mở Circle to Search + **Dịch cuộn v2 biên mờ mềm sắc nét**, giữ nóng phiên chụp **`0.1s` không hỏi lại quyền** (tự ngắt sạch sau 10 phút / khi bật Chế độ VNeID) + kiểm tra Trợ lý Google. |
 | 🎙️ **Giọng Nói 1 Chạm & Hiệu Ứng 120fps** | Tối ưu sẵn 1 chạm cho mọi môi trường (tự lọc ồn **GTCRN** + khuếch đại linh hoạt **7.5×**) kèm 7 hiệu ứng 120fps (Cỏ 4 lá, Tuyết, Hoa rơi...). |
 | 📦 **Quản Lý App · NNEX Shell · Backup QR** | Hợp nhất Gỡ rác Xiaomi CN, Đóng băng (Sao lưu/Rã đông), Kho App SHA-256, Trạm lệnh **NNEX Shell** (UID 2000) & **Sao lưu v1.8 chuyển máy mới bằng mã QR Wi-Fi trong 3 giây**. |
-| 🧩 **24 Tiện Ích Màn Hình (Widgets Aurora)** | 24 Widget **HyperOS 4 Kính Lỏng Aurora** sắc nét: Đồng hồ Meme 24h, Thời tiết theo Quận/Huyện (ghép chồng HyperOS 4), Lịch Âm–Dương 365 câu nói, Pin & Tai nghe, VietQR, VNeID/Fix TB 1 chạm. |
+| 🧩 **24 Widgets Aurora + Voice-to-Todo 🎙️** | 24 Widget **HyperOS 4 Kính Lỏng Aurora** sắc nét: Đồng hồ Meme 24h, Thời tiết Quận/Huyện (ghép chồng HyperOS 4), Lịch Âm–Dương 365 câu nói, Pin & Tai nghe, VietQR & **Widget Việc Cần Làm ghi chú bằng giọng nói Tiếng Việt 100% offline (`🎙️`)**. |
 | 🔄 **Tự Cập Nhật OTA & Trạng Thái Sống** | Trang chủ hiển thị trực tiếp trạng thái sống (`🟢/🟡`) ngay trên từng ô tính năng; tự kiểm tra bản mới trên GitHub và tải + cài APK chỉ 1 chạm. |
 
 ---
@@ -44,6 +44,12 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.9.0** *(Đảo Động Tạm dừng/Đếm tiếp đúng giây còn lại + Hẹn giờ & Lịch họp, Bật Thông báo nổi 1 chạm kế bên Cấp Full Quyền, Dịch cuộn v2 mở 0.1s & Ghi chú Giọng nói Offline trên Widget)*:
+  - **🏝️ Đảo Động Tạm dừng đếm khi mở Popup & Vuốt lên đếm tiếp đúng số giây còn lại**: Khi chọn hẹn giờ ẩn `2s / 5s / 10s`, chạm vào Đảo mở popup nổi sẽ **tạm dừng (đóng băng)** đồng hồ đếm ngược để bạn đọc/trả lời thoải mái; khi vuốt thông báo nổi lên thu về Đảo sẽ **tự đếm tiếp đúng phần giây còn lại** (ví dụ chọn `5s`, đã hiện `2s` mới chạm mở → vuốt lên chỉ đếm tiếp đúng `3s` rồi ẩn, không đếm lại từ đầu; đệm tối thiểu `1s` cho mượt hiệu ứng; có tin nhắn mới khi đang mở popup tự nạp lại đủ thời gian).
+  - **⏱️ Đảo Đếm ngược / Bấm giờ, Hẹn giờ nhanh & Lịch họp 2 cánh**: Tự động bắt Bộ đếm ngược / Bấm giờ của Đồng hồ Xiaomi & Google Clock (không chen vào báo thức rung chuông) và nhắc lịch Google Calendar / Xiaomi Calendar / Outlook lên Đảo 2 cánh; bổ sung thẻ **Hẹn giờ nhanh Đảo Động (`1p · 3p · 5p · 15p · Tùy chọn`)** chạy giây `mm:ss` trực tiếp ngay trên Đảo.
+  - **🔔 Bật Thông báo nổi 1 chạm ngay kế bên Cấp Full Quyền**: Bổ sung nút **`🔔 Nổi`** ngay cạnh nút `BẬT` / `✓ FULL` trên từng ứng dụng trong *Cấp quyền ứng dụng*, đặt song song **`[ ⚡ Cấp Full Quyền 1 Nhấn | 🔔 Bật TB Nổi ]`** trong bảng chi tiết app & bảng hoàn tất, kèm nút **`🔔 DS TB Nổi`** mở thẳng danh sách Thông báo nổi tổng của HyperOS (tự mở khóa `POST_NOTIFICATIONS` + AppOps ẩn `10020/10021/10008` qua ADB/Shizuku rồi nhảy thẳng vào cài đặt thông báo của app).
+  - **⭕ Dịch cuộn v2 — Mở tức thì `0.1s` & Biên chữ mờ mềm**: Khi bấm `✕` tắt lớp dịch, giữ nóng phiên `MediaProjection` để lần bật kế tiếp chạy trong **`0.1s`** không bị Android hỏi lại hộp thoại quay màn hình; tự động giải phóng hoàn toàn sau **10 phút không dùng** (tắt chấm quay màn hình trên thanh trạng thái), khi bấm **`Ngắt hẳn`** hoặc khi chạy **Chế độ VNeID**. Nâng cấp lớp chữ dịch đè với nền biên mờ mềm + bóng chữ nổi bật.
+  - **🎙️ Ghi chú Giọng nói Tiếng Việt 100% Offline trên Widget Việc Cần Làm**: Thêm nút **`🎙️`** trực tiếp trên Widget *Việc hôm nay* ngoài màn hình chính và trong màn sửa việc — chạm đọc Tiếng Việt (tự động nhận dạng bằng AI **Zipformer VI** tích hợp sẵn, **0 cần mạng**, không tăng dung lượng APK), tự dừng & lưu sau khi ngừng nói `1.15s`, đồng thời tạm dừng & khôi phục micro OK Google an toàn tuyệt đối.
 - **v1.8.0** *(Fix Mở Link App & Đồng hồ 24/7, Gộp Fix 5-in-1 vào Thiết lập máy mới, Lưới ảnh + Lưu thẳng Album Ảnh iPhone, Đảo Shopee/TikTok 2 cánh & Trang chủ Trạng thái Sống)*:
   - **🧭 Nâng cấp Trung tâm Fix HyperOS lên 5-in-1 & Đèn kiểm tra trực tiếp**: Bổ sung 2 mục xử lý bệnh kinh niên ROM Xiaomi CN: **(4) 🔗 Fix Mở Link Nhảy Thẳng Vào App** (tắt cướp link của Mi Browser để Shopee, TikTok, Facebook, YouTube, Maps, Lazada, Tiki, Zalo, Telegram... tự nhảy thẳng vào App) và **(5) ⌚ Bảo vệ Kết nối Đồng hồ Thông minh 24/7** (khóa Bluetooth, Doze, Autostart `10008` & Millet cho Galaxy Wearable, Garmin, Zepp, Mi Fitness, Huawei Health, Wear OS). Mọi thẻ đều có đèn quét trạng thái trực tiếp (`✓` / `Cần mở`).
   - **🧙‍♂️ Tích hợp Fix 5-in-1 vào Thiết lập 5 bước & Trạng thái Sống ngoài Trang chủ**: Nút tự động 1 chạm trong *Thiết lập máy mới* (và *Khôi phục 1 chạm sau OTA*) nay tự chạy luôn trọn bộ **4 pha** gồm cả 5 mục Fix HyperOS; bỏ nút *Test vuốt 10s* cũ cho gọn sạch. Toàn bộ **12 ô Trang chủ** nay hiển thị **trạng thái sống (`🟢/🟡/🔒`)** trực tiếp mà không cần mở từng màn hình.
