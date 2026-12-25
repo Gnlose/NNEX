@@ -2,7 +2,7 @@
 
 # 🏝️ NNEX — Trợ Lý Toàn Diện Cho Xiaomi HyperOS Nội Địa
 
-**Việt hóa toàn máy · Fix GPS / Android Auto / Gọi Zalo màn khóa · Fix Thông Báo 1 Nhấn · Đảo Động Chạm-là-Giữ · Chia sẻ Du lịch 0 Mạng · 24 Widgets Kính Lỏng Aurora**
+**Việt hóa toàn máy · Fix HyperOS 5-in-1 (Gọi Zalo · GPS · Auto · Mở Link · Đồng hồ) · Đảo Đặt xe & Shopee/TikTok 2 cánh · Lưu thẳng Ảnh iPhone 0 Mạng · 24 Widgets Aurora**
 
 [![Latest Release](https://img.shields.io/github/v/release/Gnlose/NNEX?style=for-the-badge&color=00E676&label=Phi%C3%AAn%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t)](https://github.com/Gnlose/NNEX/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%20--%2017%20(arm64--v8a)-0084FF?style=for-the-badge)](https://github.com/Gnlose/NNEX/releases/latest)
@@ -18,16 +18,16 @@
 
 | Nhóm | Tính năng chính |
 | :--- | :--- |
-| 🏝️ **Đảo Động HyperIsland (Chạm là giữ)** | Promoted Ongoing quanh camera nốt ruồi, trả lời tin nhắn ngay trên đảo, OTP 1 chạm, biến động số dư, **Đặt xe Xanh SM / Be / Grab cân đối 2 cánh**, pin tai nghe 3D & **chạm vào Đảo là giữ mở vĩnh viễn** đến khi bạn vuốt đóng. |
+| 🏝️ **Đảo Động HyperIsland (Chạm là giữ)** | Promoted Ongoing quanh camera nốt ruồi, trả lời tin nhắn ngay trên đảo, OTP 1 chạm, biến động số dư, **Đặt xe Xanh SM / Be / Grab** & **Giao hàng Shopee / TikTok Shop / Lazada / GHN / GHTK / Viettel Post 2 cánh cân đối**, pin tai nghe 3D & **chạm vào Đảo là giữ mở vĩnh viễn**. |
 | 🔔 **Fix Thông Báo 1 Nhấn & Cấp Quyền** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng** (tự đánh thức ADB không dây, tự thêm Millet/MiPush & công tắc **Tự tắt ADB & Thoát app** cho VNeID). |
-| 🧭 **Fix GPS, Android Auto & Gọi Zalo** | **1 chạm Fix cả 3 lỗi cố hữu HyperOS nội địa**: mở 4 AppOps ẩn (`10020/10021/10017/10008`) cho Zalo/Messenger/Telegram đổ chuông sáng màn khóa, GPS độ chính xác cao + Maps Timeline, và mở khóa **Android Auto** xe hơi. |
+| 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
-| 📡 **Chia Sẻ Nhanh Du Lịch (0 Mạng · Gốc 100%)** | Gửi **Ảnh & Video Gốc 100%** không nén (đệm 256 KB), bật **Trạm Wi-Fi Du Lịch 1 chạm** không cần Wi-Fi/4G (2 mã QR) & tải lần lượt từng ảnh thẳng vào Thư viện iPhone / Samsung / PC. |
-| ⭕ **Circle to Search & Dịch Cuộn** | Đè giữ cạnh đáy giữa mở Google Circle to Search + Dịch cuộn màn hình mọi ngôn ngữ về tiếng Việt tức thì (chỉ 1 dấu `✕` góc phải). |
-| 🎙️ **Giọng Nói 1 Chạm & Hiệu Ứng 120fps** | Bỏ 3 mức nhạy thủ công — tối ưu sẵn 1 chạm cho mọi môi trường (tự lọc ồn **GTCRN** + khuếch đại linh hoạt **7.5×**) kèm 7 hiệu ứng 120fps (Cỏ 4 lá, Tuyết, Hoa rơi...). |
-| 📦 **Quản Lý & Gỡ App + NNEX Shell** | Hợp nhất Gỡ rác Xiaomi CN theo ROM, Đóng băng (kèm **Sao lưu Đóng băng** & **Rã đông 1 chạm**), Kho App thiết yếu kiểm tra SHA-256 & Trạm lệnh **NNEX Shell** (UID 2000). |
+| 📡 **Chia Sẻ Du Lịch (Lưới Ảnh & Lưu Album iOS)** | Gửi **Ảnh & Video Gốc 100%** qua **Trạm Wi-Fi Du Lịch 0 mạng** (2 mã QR); trang Web trên iPhone có **Lưới ảnh/video thu nhỏ (Thumbnail Grid)** kèm nút **📲 Lưu thẳng vào Album Ảnh iPhone** 1 chạm. |
+| ⭕ **Circle to Search & Dịch Cuộn Aurora** | Giao diện Kính Lỏng Aurora đồng bộ, đè giữ cạnh đáy mở Google Circle to Search + Dịch cuộn mọi ngôn ngữ (chỉ 1 dấu `✕` góc phải) + kiểm tra trực tiếp Trợ lý Google. |
+| 🎙️ **Giọng Nói 1 Chạm & Hiệu Ứng 120fps** | Tối ưu sẵn 1 chạm cho mọi môi trường (tự lọc ồn **GTCRN** + khuếch đại linh hoạt **7.5×**) kèm 7 hiệu ứng 120fps (Cỏ 4 lá, Tuyết, Hoa rơi...). |
+| 📦 **Quản Lý App · NNEX Shell · Backup QR** | Hợp nhất Gỡ rác Xiaomi CN, Đóng băng (Sao lưu/Rã đông), Kho App SHA-256, Trạm lệnh **NNEX Shell** (UID 2000) & **Sao lưu v1.8 chuyển máy mới bằng mã QR Wi-Fi trong 3 giây**. |
 | 🧩 **24 Tiện Ích Màn Hình (Widgets Aurora)** | 24 Widget **HyperOS 4 Kính Lỏng Aurora** sắc nét: Đồng hồ Meme 24h, Thời tiết theo Quận/Huyện (ghép chồng HyperOS 4), Lịch Âm–Dương 365 câu nói, Pin & Tai nghe, VietQR, VNeID/Fix TB 1 chạm. |
-| 🔄 **Tự Cập Nhật OTA Trong App** | Tự kiểm tra bản mới trên GitHub (`Ổn định` & `Beta`), nhận Thông báo từ xa và tải + cài APK chỉ bằng 1 chạm. |
+| 🔄 **Tự Cập Nhật OTA & Trạng Thái Sống** | Trang chủ hiển thị trực tiếp trạng thái sống (`🟢/🟡`) ngay trên từng ô tính năng; tự kiểm tra bản mới trên GitHub và tải + cài APK chỉ 1 chạm. |
 
 ---
 
@@ -44,6 +44,12 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.8.0** *(Fix Mở Link App & Đồng hồ 24/7, Gộp Fix 5-in-1 vào Thiết lập máy mới, Lưới ảnh + Lưu thẳng Album Ảnh iPhone, Đảo Shopee/TikTok 2 cánh & Trang chủ Trạng thái Sống)*:
+  - **🧭 Nâng cấp Trung tâm Fix HyperOS lên 5-in-1 & Đèn kiểm tra trực tiếp**: Bổ sung 2 mục xử lý bệnh kinh niên ROM Xiaomi CN: **(4) 🔗 Fix Mở Link Nhảy Thẳng Vào App** (tắt cướp link của Mi Browser để Shopee, TikTok, Facebook, YouTube, Maps, Lazada, Tiki, Zalo, Telegram... tự nhảy thẳng vào App) và **(5) ⌚ Bảo vệ Kết nối Đồng hồ Thông minh 24/7** (khóa Bluetooth, Doze, Autostart `10008` & Millet cho Galaxy Wearable, Garmin, Zepp, Mi Fitness, Huawei Health, Wear OS). Mọi thẻ đều có đèn quét trạng thái trực tiếp (`✓` / `Cần mở`).
+  - **🧙‍♂️ Tích hợp Fix 5-in-1 vào Thiết lập 5 bước & Trạng thái Sống ngoài Trang chủ**: Nút tự động 1 chạm trong *Thiết lập máy mới* (và *Khôi phục 1 chạm sau OTA*) nay tự chạy luôn trọn bộ **4 pha** gồm cả 5 mục Fix HyperOS; bỏ nút *Test vuốt 10s* cũ cho gọn sạch. Toàn bộ **12 ô Trang chủ** nay hiển thị **trạng thái sống (`🟢/🟡/🔒`)** trực tiếp mà không cần mở từng màn hình.
+  - **📸 Web Chia sẻ Du lịch trên iPhone: Lưới Ảnh Thu nhỏ & Lưu thẳng vào Album Ảnh iOS**: Bổ sung endpoint ảnh thu nhỏ siêu tốc `/thumb` (hỗ trợ cả ảnh HEIC & khung hình video 4K, bộ đệm `LruCache`), giao diện **Lưới Ảnh/Video Kính Lỏng** cho phép tích chọn nhiều tệp và nút **📲 Lưu thẳng vào Album Ảnh iPhone** (`navigator.share({ files })` kèm chốt bảo vệ hết hạn cử chỉ Safari & thanh tốc độ `MB/s` trực tiếp).
+  - **🏝️ Đảo Động Giao hàng Shopee / TikTok Shop 2 cánh & Sân khấu Mô phỏng 6 kịch bản**: Nâng cấp parser đơn hàng cho Shopee, TikTok Shop (có chốt chống bắt nhầm thông báo video TikTok), Lazada, GHN, GHTK, Viettel Post, J&T, Tiki theo bố cục 2 cánh cân đối; nâng cấp Sân khấu mô phỏng trong app lên **6 kịch bản** (`Tin nhắn · Xanh SM/Be · Shopee/TikTok · OTP · Bank · Tai nghe`) mô phỏng đúng 2 cánh quanh camera nốt ruồi + huy hiệu **📌 Chạm-là-Giữ**.
+  - **⭕ Đồng bộ Kính Lỏng Aurora cho Circle to Search & Sao lưu v1.8 QR chuyển máy**: Làm mới toàn bộ màn *Circle to Search & Dịch cuộn* theo chuẩn Kính Lỏng Aurora + thẻ kiểm tra trực tiếp Trợ lý Google; nâng cấp **Sao lưu v1.8** (lưu thêm trạng thái Fix HyperOS, Giọng nói, Tự tắt ADB) kèm tính năng **📱 Hiện mã QR / 🌐 Hút cấu hình qua Wi-Fi nội bộ** chuyển trọn cấu hình sang máy Xiaomi mới trong 3 giây.
 - **v1.7.0** *(Trung tâm Fix GPS · Android Auto · Gọi Zalo màn khóa, Trạm Wi-Fi Du lịch 0 mạng gốc 100%, Đảo Đặt xe Xanh SM/Be & Chạm-là-Giữ, tinh gọn toàn app)*:
   - **🧭 Trung tâm Fix GPS, Android Auto & Gọi Zalo màn khóa (1 Nhấn)**: Màn hình chuyên dụng mới cho phép chạy **⚡ Fix Toàn Bộ Cả 3 Mục (1 Nhấn)** hoặc từng mục riêng: (1) Mở 4 AppOps Xiaomi ẩn (`10020/10021/10017/10008`) cho Zalo, Messenger, Telegram, WhatsApp, Viber, LINE để cuộc gọi đến đổ chuông sáng màn khóa tức thì; (2) Bật GPS độ chính xác cao (`location_mode=3`), A-GPS, Wi-Fi/BLE scan, đồng bộ NTP Google & mở quyền Google Maps Timeline; (3) Mở khóa Full quyền + AppOps + Millet cho **Android Auto** (kèm nút cài nhanh trên CH Play nếu thiếu).
   - **🏝️ Đảo Động Chạm-là-Giữ & Đặt xe Xanh SM / Be / Grab 2 cánh cân đối**: Mở rộng nhận diện Xanh SM, Be, Grab, TADA, Mai Linh, Gojek, Lalamove, AhaMove, ShopeeFood kèm bố cục 2 cánh cân đối (trái: trạng thái/hãng xe · phải: biển số + phút tới). Tích hợp cơ chế **Chạm vào Đảo là giữ vĩnh viễn** (`READ_LOGS` chỉ bật khi có bộ đếm tự ẩn đang chạy + bắt sự kiện mở rộng/trả lời/hành động), tự hủy đếm ngược để bạn thoải mái đọc và trả lời tới khi tự vuốt đóng.
