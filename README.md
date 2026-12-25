@@ -42,6 +42,10 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.6.3** *(Fix Thông báo thuần hệ thống, Tách Cấp Full Quyền & Xác minh ADB Wi-Fi / 4G/5G thật 100%)*:
+  - **Sửa triệt để lỗi "ADB kết nối ảo" (Wi-Fi & 4G/5G 5555)**: Mọi lần kiểm tra ADB nay chạy **ping lệnh shell thật (`shell:echo`)** + tự hủy socket chết ngay khi rớt Wi-Fi, đổi IP hoặc mở cổng `5555` (`AdbKeepAliveService` + `NnShellBridge` + `AdbAutoDialog`), hỗ trợ hộp thoại cấp phép RSA khi bật `ADB 4G/5G (5555)` và thêm nút **🔌 Ngắt & Reset ADB**.
+  - **Tách rạch ròi 2 luồng**: Màn **Chống trễ thông báo** (`⚡ Fix Thông báo 1 Nhấn`) nay chỉ chạy Fix hệ thống siêu nhanh 3–5 giây (8 khóa Millet, Aurogon, Ngủ đêm Immobulus, NetPolicy, Deep Doze Gmail, Ngủ đông app, FCM Heartbeat), **bỏ sạch** các bước kiểm tra *Pin khóa / Pin OK / Pin PowerKeeper / Tự khởi chạy (Autostart)* và không bấm UI từng app gây rườm rà; sửa luôn lỗi báo nhầm `! Cần ADB` khi `GmsBind` đang tự nối.
+  - **Chuyển 1 chạm sang `🔑 Cấp quyền ứng dụng`**: App nào bạn muốn nổ thông báo toàn diện thì chỉ cần mở *Cấp quyền ứng dụng* (hoặc bấm trực tiếp nút *🔑 Cấp Full Quyền cho từng App* ngay trong kết quả Fix / tab *App FCM* / thông báo app mới) để bật Full quyền + Pin cho app đó.
 - **v1.6.2** *(Chống trễ thông báo đúng 1 nút duy nhất & Bỏ mục Chọn app ưu tiên Fix)*:
   - Bỏ hoàn toàn ngăn thu gọn *Tùy chọn & Chi tiết nâng cao* trên màn *Chống trễ thông báo* — giao diện đầu trang chỉ còn đúng **1 nút `⚡ Chẩn đoán & Fix Thông báo 1 Nhấn`** gọn sạch (chạm xong xem đủ chẩn đoán, *Test vuốt 10s*, *Heartbeat* & *GCM gốc* ngay trong bảng kết quả).
   - Xóa bỏ mục *Chọn app cần ưu tiên Fix* rườm rà: mọi ứng dụng bạn thêm trong danh sách **App Millet** (và app mới cài có thông báo) đều tự động được ưu tiên Fix đồng loạt khi bấm 1 Nhấn.
