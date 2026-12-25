@@ -42,6 +42,9 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.6.2** *(Chống trễ thông báo đúng 1 nút duy nhất & Bỏ mục Chọn app ưu tiên Fix)*:
+  - Bỏ hoàn toàn ngăn thu gọn *Tùy chọn & Chi tiết nâng cao* trên màn *Chống trễ thông báo* — giao diện đầu trang chỉ còn đúng **1 nút `⚡ Chẩn đoán & Fix Thông báo 1 Nhấn`** gọn sạch (chạm xong xem đủ chẩn đoán, *Test vuốt 10s*, *Heartbeat* & *GCM gốc* ngay trong bảng kết quả).
+  - Xóa bỏ mục *Chọn app cần ưu tiên Fix* rườm rà: mọi ứng dụng bạn thêm trong danh sách **App Millet** (và app mới cài có thông báo) đều tự động được ưu tiên Fix đồng loạt khi bấm 1 Nhấn.
 - **v1.6.1** *(Tinh gọn Chống trễ thông báo 1 nút bấm & Bỏ Khóa Đa nhiệm rườm rà)*:
   - **Gộp thành 1 nút duy nhất (`⚡ Chẩn đoán & Fix Thông báo 1 Nhấn`)**: bỏ hết các hàng nút thừa gây rối mắt trên màn *Chống trễ thông báo*, gom toàn bộ *Khiên giữ nền · Chọn app Fix · Test vuốt · GCM gốc · Công tắc 0-ADB* vào 1 ngăn *"Tùy chọn & Chi tiết nâng cao"* thu gọn gọn gàng.
   - **Xóa bỏ hoàn toàn mục *Khóa Đa nhiệm*** trên toàn app (Trang chủ, Thiết lập 5 bước, Cấp quyền, Chống trễ thông báo & Automation) để luồng thiết lập nhanh, sạch và không báo thiếu thừa.
