@@ -2,7 +2,7 @@
 
 # 🏝️ NNEX — Trợ Lý Toàn Diện Cho Xiaomi HyperOS Nội Địa
 
-**Việt hóa toàn máy · Theme Kính Lỏng `.mtz` · Fix Thông Báo 1 Nhấn · Đảo Động HyperIsland · Circle to Search & Dịch Cuộn · Kính Lỏng MeeTube**
+**Việt hóa toàn máy · Fix GPS / Android Auto / Gọi Zalo màn khóa · Fix Thông Báo 1 Nhấn · Đảo Động Chạm-là-Giữ · Chia sẻ Du lịch 0 Mạng · 24 Widgets Kính Lỏng Aurora**
 
 [![Latest Release](https://img.shields.io/github/v/release/Gnlose/NNEX?style=for-the-badge&color=00E676&label=Phi%C3%AAn%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t)](https://github.com/Gnlose/NNEX/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%20--%2017%20(arm64--v8a)-0084FF?style=for-the-badge)](https://github.com/Gnlose/NNEX/releases/latest)
@@ -18,13 +18,15 @@
 
 | Nhóm | Tính năng chính |
 | :--- | :--- |
-| 🏝️ **Đảo Động HyperIsland** | Hỗ trợ Promoted Ongoing quanh camera nốt ruồi, trả lời tin nhắn ngay trên đảo, OTP 1 chạm, biến động số dư ngân hàng VN, đặt xe, hiệu ứng mở nắp tai nghe 3D & tự ẩn theo bộ đếm. |
-| 🔔 **Fix Thông Báo 1 Nhấn** | Tối ưu Millet, FCM, Deep Doze, tự bật quyền chạy nền & chống trễ Zalo / Messenger / Telegram / Gmail ngay cả khi tắt ADB. |
-| 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + nạp Theme `.mtz` NNEX Việt hóa kèm khiên chống HyperOS tự reset Theme. |
-| ⭕ **Circle to Search & Dịch Cuộn** | Đè giữ cạnh đáy giữa mở Google Circle to Search + Dịch cuộn màn hình mọi ngôn ngữ về tiếng Việt tức thì. |
-| 🎙️ **NN Voice & Hiệu Ứng** | Gọi trợ lý giọng nói offline tối ưu cho Xiaomi + hiệu ứng Cỏ 4 lá / Pháo hoa / Tuyết rơi. |
-| 🎨 **Studio Kính Lỏng & Hiệu Ứng** | Tùy chỉnh Tuyết rơi 3 lớp / Hoa anh đào / Sao đêm ở Trang chủ, 5 màu Accent OLED, chuyển nhanh Kính Lỏng ↔ AMOLED Thuần Đen, và rung Haptics 4 mức. |
-| 🧩 **15 Tiện Ích Màn Hình (Widgets)** | Đồng hồ + Thời tiết địa phương (hỗ trợ ghép chồng HyperOS 4), Lịch Âm–Dương 365 câu nói vui theo giờ, Pin & Tai nghe, VNeID/Fix TB 1 chạm. |
+| 🏝️ **Đảo Động HyperIsland (Chạm là giữ)** | Promoted Ongoing quanh camera nốt ruồi, trả lời tin nhắn ngay trên đảo, OTP 1 chạm, biến động số dư, **Đặt xe Xanh SM / Be / Grab cân đối 2 cánh**, pin tai nghe 3D & **chạm vào Đảo là giữ mở vĩnh viễn** đến khi bạn vuốt đóng. |
+| 🔔 **Fix Thông Báo 1 Nhấn & Cấp Quyền** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng** (tự đánh thức ADB không dây, tự thêm Millet/MiPush & công tắc **Tự tắt ADB & Thoát app** cho VNeID). |
+| 🧭 **Fix GPS, Android Auto & Gọi Zalo** | **1 chạm Fix cả 3 lỗi cố hữu HyperOS nội địa**: mở 4 AppOps ẩn (`10020/10021/10017/10008`) cho Zalo/Messenger/Telegram đổ chuông sáng màn khóa, GPS độ chính xác cao + Maps Timeline, và mở khóa **Android Auto** xe hơi. |
+| 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
+| 📡 **Chia Sẻ Nhanh Du Lịch (0 Mạng · Gốc 100%)** | Gửi **Ảnh & Video Gốc 100%** không nén (đệm 256 KB), bật **Trạm Wi-Fi Du Lịch 1 chạm** không cần Wi-Fi/4G (2 mã QR) & tải lần lượt từng ảnh thẳng vào Thư viện iPhone / Samsung / PC. |
+| ⭕ **Circle to Search & Dịch Cuộn** | Đè giữ cạnh đáy giữa mở Google Circle to Search + Dịch cuộn màn hình mọi ngôn ngữ về tiếng Việt tức thì (chỉ 1 dấu `✕` góc phải). |
+| 🎙️ **Giọng Nói 1 Chạm & Hiệu Ứng 120fps** | Bỏ 3 mức nhạy thủ công — tối ưu sẵn 1 chạm cho mọi môi trường (tự lọc ồn **GTCRN** + khuếch đại linh hoạt **7.5×**) kèm 7 hiệu ứng 120fps (Cỏ 4 lá, Tuyết, Hoa rơi...). |
+| 📦 **Quản Lý & Gỡ App + NNEX Shell** | Hợp nhất Gỡ rác Xiaomi CN theo ROM, Đóng băng (kèm **Sao lưu Đóng băng** & **Rã đông 1 chạm**), Kho App thiết yếu kiểm tra SHA-256 & Trạm lệnh **NNEX Shell** (UID 2000). |
+| 🧩 **24 Tiện Ích Màn Hình (Widgets Aurora)** | 24 Widget **HyperOS 4 Kính Lỏng Aurora** sắc nét: Đồng hồ Meme 24h, Thời tiết theo Quận/Huyện (ghép chồng HyperOS 4), Lịch Âm–Dương 365 câu nói, Pin & Tai nghe, VietQR, VNeID/Fix TB 1 chạm. |
 | 🔄 **Tự Cập Nhật OTA Trong App** | Tự kiểm tra bản mới trên GitHub (`Ổn định` & `Beta`), nhận Thông báo từ xa và tải + cài APK chỉ bằng 1 chạm. |
 
 ---
@@ -33,8 +35,8 @@
 
 1. Tải tệp **`NNEX_v..._Official.apk`** ở mục **[Releases](https://github.com/Gnlose/NNEX/releases/latest)**.
 2. Mở tệp APK vừa tải → Cấp quyền **"Cho phép cài từ nguồn này"** (Android/HyperOS) để cài đặt.
-3. Mở **NNEX** → làm theo **5 bước Thiết lập trọn bộ** (tự động cấp Full Quyền + Fix TB + Khóa Đa Nhiệm qua ADB chỉ 1 chạm):
-   - Kết nối ADB không dây tự động → Bấm **"⚡ Cấp Full Quyền + Fix TB + Khóa Đa Nhiệm"** → Việt hóa + Theme NNEX → Kiểm tra 5 khiên Offline → Bấm **"🔒 Tắt hẳn ADB & Hoàn tất"** rồi thoát/vuốt app vẫn chạy 24/7!
+3. Mở **NNEX** → làm theo **5 bước Thiết lập trọn bộ** (tự động cấp Full Quyền + Fix TB qua ADB chỉ 1 chạm; xong 5/5 thẻ tự ẩn gọn trên Trang chủ và luôn mở lại được trong **📖 Hướng dẫn**):
+   - Kết nối ADB không dây tự động → Bấm **"⚡ Cấp Full Quyền & Fix Thông báo"** → Fix GPS / Android Auto / Gọi Zalo màn khóa → Việt hóa + Theme NNEX → Bấm **"🔒 Tắt hẳn ADB & Hoàn tất"** rồi thoát/vuốt app vẫn chạy 24/7!
 4. Khi tắt hẳn ADB cho **VNeID / Ngân hàng** ở Bước 5 (hoặc màn **An toàn VNeID & Bank**), NNEX giữ nguyên chế độ Offline và **không tự bật lại ADB ngầm**.
 5. Khi có bản mới, NNEX sẽ **tự thông báo** hoặc bạn vào tab **Kết nối → 🔄 Cập nhật** để tải về trực tiếp trong app.
 
@@ -42,6 +44,13 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.7.0** *(Trung tâm Fix GPS · Android Auto · Gọi Zalo màn khóa, Trạm Wi-Fi Du lịch 0 mạng gốc 100%, Đảo Đặt xe Xanh SM/Be & Chạm-là-Giữ, tinh gọn toàn app)*:
+  - **🧭 Trung tâm Fix GPS, Android Auto & Gọi Zalo màn khóa (1 Nhấn)**: Màn hình chuyên dụng mới cho phép chạy **⚡ Fix Toàn Bộ Cả 3 Mục (1 Nhấn)** hoặc từng mục riêng: (1) Mở 4 AppOps Xiaomi ẩn (`10020/10021/10017/10008`) cho Zalo, Messenger, Telegram, WhatsApp, Viber, LINE để cuộc gọi đến đổ chuông sáng màn khóa tức thì; (2) Bật GPS độ chính xác cao (`location_mode=3`), A-GPS, Wi-Fi/BLE scan, đồng bộ NTP Google & mở quyền Google Maps Timeline; (3) Mở khóa Full quyền + AppOps + Millet cho **Android Auto** (kèm nút cài nhanh trên CH Play nếu thiếu).
+  - **🏝️ Đảo Động Chạm-là-Giữ & Đặt xe Xanh SM / Be / Grab 2 cánh cân đối**: Mở rộng nhận diện Xanh SM, Be, Grab, TADA, Mai Linh, Gojek, Lalamove, AhaMove, ShopeeFood kèm bố cục 2 cánh cân đối (trái: trạng thái/hãng xe · phải: biển số + phút tới). Tích hợp cơ chế **Chạm vào Đảo là giữ vĩnh viễn** (`READ_LOGS` chỉ bật khi có bộ đếm tự ẩn đang chạy + bắt sự kiện mở rộng/trả lời/hành động), tự hủy đếm ngược để bạn thoải mái đọc và trả lời tới khi tự vuốt đóng.
+  - **📡 Chia sẻ nhanh Du lịch (Ảnh/Video Gốc 100% & Trạm Wi-Fi 0 mạng)**: Thêm nút chọn **🖼️ Ảnh & Video Gốc 100%** nguyên bản, nâng cấp tab **🏕️ Khác hãng / Du lịch (QR 0 mạng)** với **Trạm Wi-Fi Du Lịch 1 Chạm** (`LocalOnlyHotspot` + 2 mã QR nối Wi-Fi & mở trang tải không cần 4G/Wi-Fi chung), tăng bộ đệm truyền tải lên `256 KB` và thêm nút **📲 Tải lần lượt từng Ảnh/Video gốc** trên Web Portal.
+  - **🔔 Tinh gọn Chống trễ TB & Đồng bộ 2 tab Cấp quyền ứng dụng**: Bảng kết quả Fix TB 1 Nhấn gọn sạch chỉ còn đúng 1 nút **✓ Hoàn tất**; thay tab thứ 2 bằng **🔑 Cấp quyền ứng dụng** đồng bộ 2 chiều, tự đánh thức Wireless ADB + thêm Millet/MiPush khi cấp quyền và bổ sung công tắc **Tự tắt ADB & Thoát app khi cấp xong** (cùng nút **🔒 Tắt ADB & Thoát ngay**) an toàn tuyệt đối cho VNeID/Ngân hàng.
+  - **🎙️ Giọng nói OK Google 1 Chạm mọi môi trường & 24 Widgets Aurora**: Loại bỏ 3 nút độ nhạy thủ công — tự kích hoạt khử ồn **GTCRN**, nhấn phụ âm và khuếch đại **7.5×** chống vỡ tiếng. Nâng cấp khung trưng bày **24 Widgets** chuẩn **HyperOS 4 Kính Lỏng Aurora**.
+  - **📦 Hợp nhất Quản lý App, NNEX Shell & Khóa giao diện Kính Lỏng OLED**: Hợp nhất Gỡ rác CN + Đóng băng (có **Sao lưu Đóng băng** & **Rã đông đã lưu**) + Kho App Thiết yếu; đổi tên máy chủ lệnh sang **💻 NNEX Shell** kèm lệnh mẫu HyperOS/Millet/GPS; gỡ bỏ các mô-đun thừa (FPS/HUD, Lab Phần cứng, Studio Giao diện), khóa duy nhất giao diện **Kính Lỏng OLED Đen** siêu sạch, bố cục Trang chủ **3×4 đối xứng** và tự ẩn thẻ Thiết lập 5/5 khi đã hoàn tất (luôn mở lại được ở đầu màn **📖 Hướng dẫn**).
 - **v1.6.3** *(Fix Thông báo thuần hệ thống, Tách Cấp Full Quyền & Xác minh ADB Wi-Fi / 4G/5G thật 100%)*:
   - **Sửa triệt để lỗi "ADB kết nối ảo" (Wi-Fi & 4G/5G 5555)**: Mọi lần kiểm tra ADB nay chạy **ping lệnh shell thật (`shell:echo`)** + tự hủy socket chết ngay khi rớt Wi-Fi, đổi IP hoặc mở cổng `5555` (`AdbKeepAliveService` + `NnShellBridge` + `AdbAutoDialog`), hỗ trợ hộp thoại cấp phép RSA khi bật `ADB 4G/5G (5555)` và thêm nút **🔌 Ngắt & Reset ADB**.
   - **Tách rạch ròi 2 luồng**: Màn **Chống trễ thông báo** (`⚡ Fix Thông báo 1 Nhấn`) nay chỉ chạy Fix hệ thống siêu nhanh 3–5 giây (8 khóa Millet, Aurogon, Ngủ đêm Immobulus, NetPolicy, Deep Doze Gmail, Ngủ đông app, FCM Heartbeat), **bỏ sạch** các bước kiểm tra *Pin khóa / Pin OK / Pin PowerKeeper / Tự khởi chạy (Autostart)* và không bấm UI từng app gây rườm rà; sửa luôn lỗi báo nhầm `! Cần ADB` khi `GmsBind` đang tự nối.
