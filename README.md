@@ -2,7 +2,7 @@
 
 # 🏝️ NNEX — Trợ Lý Toàn Diện Cho Xiaomi HyperOS Nội Địa
 
-**Việt hóa toàn máy · Web Album OLED 2 tab Nhận/Gửi & Chạm NFC · Đảo Động Tạm dừng/Đếm tiếp + Hẹn giờ & Lịch họp · Dịch cuộn 0.1s biên mềm · Bật TB nổi 1 chạm · Ghi chú Giọng nói Offline 🎙️**
+**Việt hóa toàn máy · Phòng Chia Sẻ Trực Tiếp Đa Thiết Bị 1 Mã QR (App & Web Live) · Đảo Động Tạm dừng/Đếm tiếp + Hẹn giờ & Lịch họp · Dịch cuộn 0.1s biên mềm · Bật TB nổi 1 chạm · Ghi chú Giọng nói Offline 🎙️**
 
 [![Latest Release](https://img.shields.io/github/v/release/Gnlose/NNEX?style=for-the-badge&color=00E676&label=Phi%C3%AAn%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t)](https://github.com/Gnlose/NNEX/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%20--%2017%20(arm64--v8a)-0084FF?style=for-the-badge)](https://github.com/Gnlose/NNEX/releases/latest)
@@ -22,7 +22,7 @@
 | 🔔 **Fix TB 1 Nhấn · Full Quyền & TB Nổi** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng**: có nút **`🔔 Nổi`** ngay kế bên nút **Cấp Full Quyền 1 Nhấn** của từng app, nút **`🔔 DS TB Nổi`** tổng HyperOS, tự đánh thức ADB không dây & công tắc **Tự tắt ADB & Thoát app** cho VNeID. |
 | 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
-| 📡 **Chia Sẻ Du Lịch (App & Web Sáng Trắng · 2 Thẻ Nhận/Gửi · NFC)** | Tinh gọn giao diện Chia sẻ nhanh trong app đồng bộ sáng trắng tối giản như trang Web: 2 thẻ lớn **`Nhận`** (Xanh dương) / **`Gửi`** (Xanh ngọc) bên dưới, menu **`⋮`** gọn sạch, hỗ trợ **Ảnh/Video Gốc 100%**, **Trạm Wi-Fi 0 mạng**, QR & **Chạm NFC để nhận**. |
+| 📡 **Phòng Chia Sẻ Trực Tiếp v2.0 (Đa thiết bị 1 QR · Trọn 5 nâng cấp)** | Chạm thẳng khoảng trắng giữa app chọn **Albums (Ảnh & Video cùng lúc), Tệp, Thư mục, APK** cộng dồn xem lưới 4 cột trực tiếp; bấm **`⋮` góc trên phải** lấy QR, NFC, Trạm Wi-Fi 0 mạng, bộ đếm **`🟢 N máy đang kết nối`**, công tắc **`🔄 Phòng Du Lịch Chung`**, service giữ sóng không rớt khi chuyển app & mục tải riêng Tệp/Thư mục trên Web — nhiều máy quét 1 QR nhận mới tức thì! |
 | ⭕ **Circle to Search & Dịch Cuộn v2 (0.1s)** | Giao diện Kính Lỏng Aurora, đè giữ cạnh đáy mở Circle to Search + **Dịch cuộn v2 biên mờ mềm sắc nét**, giữ nóng phiên chụp **`0.1s` không hỏi lại quyền** (tự ngắt sạch sau 10 phút / khi bật Chế độ VNeID) + kiểm tra Trợ lý Google. |
 | 🎙️ **Giọng Nói 1 Chạm & Hiệu Ứng 120fps** | Tối ưu sẵn 1 chạm cho mọi môi trường (tự lọc ồn **GTCRN** + khuếch đại linh hoạt **7.5×**) kèm 7 hiệu ứng 120fps (Cỏ 4 lá, Tuyết, Hoa rơi...). |
 | 📦 **Quản Lý App · NNEX Shell · Backup QR** | Hợp nhất Gỡ rác Xiaomi CN, Đóng băng (Sao lưu/Rã đông), Kho App SHA-256, Trạm lệnh **NNEX Shell** (UID 2000) & **Sao lưu v1.8 chuyển máy mới bằng mã QR Wi-Fi trong 3 giây**. |
@@ -44,6 +44,15 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v2.0.0** *(Phòng Chia Sẻ Trực Tiếp Đa Thiết Bị 1 Mã QR — Chọn Albums Ảnh+Video / Tệp / Thư mục Ngay Khoảng Trắng & Trọn Bộ 5 Nâng Cấp)*:
+  - **🖼️ Chạm Khoảng Trắng Chọn Nguồn & Lưới Ảnh Sống Trong App**: Chạm thẳng vùng trắng giữa màn hình (hoặc `+ Thêm`) để chọn **🖼️ Albums *(chọn cả Ảnh & Video cùng lúc)***, **📄 Tệp**, **📁 Thư mục** hoặc **📦 App (.apk)**. Toàn bộ ảnh/video đã chọn hiển thị ngay dạng lưới 4 cột kèm nút `✕` gỡ từng mục và cộng dồn thêm không làm mất ảnh cũ.
+  - **📡 Gom Toàn Bộ Kết Nối Vào Nút `⋮` Góc Trên Phải**: Giữ nguyên nút **`⋮`** bên phải (cùng thanh trạng thái `QR · NFC / 🟢 N máy`) để mở **Trạm Kết Nối Tổng Hợp** gồm **Mã QR phòng**, **Chạm lưng NFC**, **Trạm Wi-Fi Du lịch 0 mạng**, **Quick Share Android quanh đây**, **🔄 Phòng Du Lịch Chung** và các tiện ích Lịch sử / Đổi tên / Ghim nhanh.
+  - **🔄 Đa Thiết Bị Quét Chung 1 QR · Đồng Bộ Trực Tiếp Thời Gian Thực *(5 Nâng Cấp Toàn Diện)***:
+    1. **Bộ đếm máy đang kết nối (`🟢 N máy`)** trực tiếp trên thanh đầu app, Trạm `⋮` và trang Web.
+    2. **Web tự cập nhật không gián đoạn (`1.5s`)**: Thêm/bớt mục bên máy tạo mã, mọi iPhone/Android đã quét QR tự hiện ảnh mới ngay với thông báo `✨ Vừa thêm N mục mới` mà **không mất dấu tích đang chọn và không thoát trình xem ảnh toàn màn hình**.
+    3. **🔄 Phòng Du Lịch Chung (Tùy chọn trong `⋮`)**: Khi bật, ảnh/video mà các máy khác gửi lên qua tab `Gửi` sẽ tự động nhập vào phòng để tất cả các máy khác tải về được luôn qua cùng 1 mã QR!
+    4. **Dịch vụ nền giữ phòng (`NnQuickShareRoomService`)**: Giữ Wi-Fi Lock & máy chủ Web luôn sống ổn định khi bạn nhảy ra ngoài Album/Thư mục chọn thêm ảnh — không bị đứt giữa chừng khi các máy khác đang tải video 4K.
+    5. **Mục Tải Tệp & Thư mục Gốc Riêng Trên Web**: Tự động ẩn khi chỉ gửi Ảnh/Video để giữ lưới 4 cột sạch đẹp; tự hiện bảng `📄 Tệp & Thư mục gốc (N)` kèm nút `⬇ Tải` / `📦 .ZIP` ngay bên dưới khi bạn chia sẻ thêm PDF, ZIP, APK hoặc Thư mục.
 - **v1.9.3** *(Thiết Kế Lại Màn Chia Sẻ Nhanh Trong App Tối Giản Sáng Trắng Như Trang Web — 2 Thẻ Nhận / Gửi & Menu ⋮)*:
   - **🎨 Màn Hình Chia Sẻ Nhanh Sáng Trắng Tối Giản Đồng Bộ 100% Với Web**: Loại bỏ hoàn toàn bố cục nhiều hàng nút rối mắt cũ — chuyển sang nền sáng trắng `#FFFFFF` thanh thoát với khoảng trống phía trên rõ ràng và **2 thẻ lớn nổi bật ở cạnh dưới**: **`Nhận`** *(Xanh dương gradient)* & **`Gửi`** *(Xanh ngọc gradient)*.
   - **🧭 Luồng Thao Tác 1 Chạm Siêu Gọn**:
