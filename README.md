@@ -22,7 +22,7 @@
 | 🔔 **Fix TB 1 Nhấn · Full Quyền & TB Nổi** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng**: có nút **`🔔 Nổi`** ngay kế bên nút **Cấp Full Quyền 1 Nhấn** của từng app, nút **`🔔 DS TB Nổi`** tổng HyperOS, tự đánh thức ADB không dây & công tắc **Tự tắt ADB & Thoát app** cho VNeID. |
 | 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
-| 📡 **Phòng Chia Sẻ Trực Tiếp v2.0.2 (3 Tab Kết Nối · NFC Chuẩn HCE · Xem Ảnh Mượt)** | Xem tên từng máy đang kết nối (`iPhone`, `Android`, `PC`); **`⋮` 3 tab (`Mã QR` [Chung Wi-Fi / Mạng khách 0 data, Phòng chung luôn bật] · `Quick Share` · `NFC` Listen-Only + Ví HCE)**; xem ảnh Web mượt không trùng nút `✕` trên iOS; chọn **3 icon HyperOS (`Albums`, `Thư mục`, `Tệp tin`)**! |
+| 📡 **Phòng Chia Sẻ Trực Tiếp v2.0.3 (Siêu Gọn · 1 Khung QR Tự Chuyển)** | Hiện gọn đúng **`N mục`**; **`Mạng khách`** bỏ sạch B1/B2 chỉ còn **1 khung QR duy nhất** *(tự rung & đổi ngay sang QR vào phòng khi máy kia vừa nối sóng 0 data, hoặc hiện 1 QR luôn nếu bật Hotspot sẵn)*; xem tên từng máy (`iPhone`, `Android`, `PC`), NFC HCE & 3 icon HyperOS! |
 | ⭕ **Circle to Search & Dịch Cuộn v2 (0.1s)** | Giao diện Kính Lỏng Aurora, đè giữ cạnh đáy mở Circle to Search + **Dịch cuộn v2 biên mờ mềm sắc nét**, giữ nóng phiên chụp **`0.1s` không hỏi lại quyền** (tự ngắt sạch sau 10 phút / khi bật Chế độ VNeID) + kiểm tra Trợ lý Google. |
 | 🎙️ **Giọng Nói 1 Chạm & Hiệu Ứng 120fps** | Tối ưu sẵn 1 chạm cho mọi môi trường (tự lọc ồn **GTCRN** + khuếch đại linh hoạt **7.5×**) kèm 7 hiệu ứng 120fps (Cỏ 4 lá, Tuyết, Hoa rơi...). |
 | 📦 **Quản Lý App · NNEX Shell · Backup QR** | Hợp nhất Gỡ rác Xiaomi CN, Đóng băng (Sao lưu/Rã đông), Kho App SHA-256, Trạm lệnh **NNEX Shell** (UID 2000) & **Sao lưu v1.8 chuyển máy mới bằng mã QR Wi-Fi trong 3 giây**. |
@@ -44,6 +44,11 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v2.0.3** *(Tinh Gọn Hiển Thị `N mục` & 1 Khung QR Tự Chuyển Thông Minh Ở Mục Mạng Khách)*:
+  - **🧹 Dọn Sạch Đầu Danh Sách Đã Chọn**: Xóa bỏ dòng `📡 Phòng trực tiếp` và dòng chữ nhỏ `🟢 ... · Bấm ⋮ xem QR` ở dưới — nay chỉ hiển thị gọn đúng số lượng (**`1 mục`**, **`5 mục`**...) bên cạnh 2 nút `+ Thêm` & `✕ Dọn`.
+  - **⚡ Mạng Khách Chỉ Còn 1 Khung QR Duy Nhất (Bỏ Sạch B1/B2 & Nút Chuyển)**:
+    - Nếu bạn bật sẵn *Điểm phát sóng cá nhân* trên máy, mục `Mạng khách` hiện ngay **1 mã QR Vào phòng duy nhất** *(ảnh NNEX chạy cục bộ 0 tốn data)*.
+    - Nếu NNEX tự phát sóng 0-Internet, app theo dõi thiết bị mới nối sóng mỗi `0.8s` — **ngay khi máy kia vừa nối vào Wi-Fi xong là máy bạn rung nhẹ và tự đổi sang QR vào phòng** *(hoặc chạm trực tiếp vào mã QR để chuyển tay bất cứ lúc nào)*.
 - **v2.0.2** *(Fix Chạm NFC HyperOS, Xóa Dấu X Trùng Xem Ảnh iPhone, Ẩn Công Tắc Phòng Chung & Nhận Diện Tên Model Thiết Bị)*:
   - **📶 Sửa Chạm NFC HCE Trên Xiaomi HyperOS & iPhone**: Bật chế độ **NFC Chỉ-Lắng-Nghe (`setDiscoveryTechnology`)** trên Android 15/16 để tránh đụng sóng đầu đọc khi 2 máy chạm lưng nhau, sửa đọc **Extended APDU (`00 B0 ... 00`)** cho CoreNFC iPhone & nới `SELECT P2`, đồng thời thêm nút **`Mở Cài đặt NFC`** kèm nhắc chọn **Ví HCE** ngay trong tab NFC.
   - **🖼️ Sửa Trùng Nút `✕` Khi Xem Ảnh Trên iPhone (Safari QR Scanner)**: Gỡ bỏ nút `✕` ở góc trên trái trình xem ảnh Web *(nơi hay bấm nhầm vào nút `✕` hệ thống của iOS khiến thoát cả trang Web)* — thay bằng nút **`← Quay lại`** tiện ngón cái ở thanh dưới cạnh nút `Nhận ảnh này`.
