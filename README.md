@@ -22,7 +22,7 @@
 | 🔔 **Fix TB 1 Nhấn · Full Quyền & TB Nổi** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng**: có nút **`🔔 Nổi`** ngay kế bên nút **Cấp Full Quyền 1 Nhấn** của từng app, nút **`🔔 DS TB Nổi`** tổng HyperOS, tự đánh thức ADB không dây & công tắc **Tự tắt ADB & Thoát app** cho VNeID. |
 | 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
-| 📡 **Phòng Chia Sẻ Trực Tiếp v2.0.3 (Siêu Gọn · 1 Khung QR Tự Chuyển)** | Hiện gọn đúng **`N mục`**; **`Mạng khách`** bỏ sạch B1/B2 chỉ còn **1 khung QR duy nhất** *(tự rung & đổi ngay sang QR vào phòng khi máy kia vừa nối sóng 0 data, hoặc hiện 1 QR luôn nếu bật Hotspot sẵn)*; xem tên từng máy (`iPhone`, `Android`, `PC`), NFC HCE & 3 icon HyperOS! |
+| 📡 **Phòng Chia Sẻ Trực Tiếp v2.1.0 (3 Chế Độ QR · Chung Wi-Fi / Phát Wi-Fi / Từ Xa 4G/5G)** | Bỏ hẳn NFC cho gọn nhẹ; còn đúng **2 tab (`Mã QR · Quick Share`)** với **3 chế độ QR**: **(1) `Chung Wi-Fi`** *(0 data)*, **(2) `Phát Wi-Fi` cá nhân** *(máy quen tự nối quét 1 QR vào thẳng phòng, 0 data)* và **(3) `Từ xa` (4G/5G / Khác mạng)** tạo ngay **1 QR + Link HTTPS** (`📋 Chép` / `📤 Gửi`); kèm danh sách tên máy kết nối (`iPhone`, `Android`, `PC`)! |
 | ⭕ **Circle to Search & Dịch Cuộn v2 (0.1s)** | Giao diện Kính Lỏng Aurora, đè giữ cạnh đáy mở Circle to Search + **Dịch cuộn v2 biên mờ mềm sắc nét**, giữ nóng phiên chụp **`0.1s` không hỏi lại quyền** (tự ngắt sạch sau 10 phút / khi bật Chế độ VNeID) + kiểm tra Trợ lý Google. |
 | 🎙️ **Giọng Nói 1 Chạm & Hiệu Ứng 120fps** | Tối ưu sẵn 1 chạm cho mọi môi trường (tự lọc ồn **GTCRN** + khuếch đại linh hoạt **7.5×**) kèm 7 hiệu ứng 120fps (Cỏ 4 lá, Tuyết, Hoa rơi...). |
 | 📦 **Quản Lý App · NNEX Shell · Backup QR** | Hợp nhất Gỡ rác Xiaomi CN, Đóng băng (Sao lưu/Rã đông), Kho App SHA-256, Trạm lệnh **NNEX Shell** (UID 2000) & **Sao lưu v1.8 chuyển máy mới bằng mã QR Wi-Fi trong 3 giây**. |
@@ -44,6 +44,12 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v2.1.0** *(Bỏ Hẳn NFC · Tối Giản 2 Tab `Mã QR · Quick Share` Với Đúng 3 Chế Độ: `Chung Wi-Fi`, `Phát Wi-Fi` Cá Nhân & `Từ Xa` 4G/5G)*:
+  - **🧹 Gỡ Bỏ Hoàn Toàn NFC**: Gỡ bỏ toàn bộ dịch vụ HCE, nút chạm NFC và tab NFC trong *Chia sẻ nhanh* để giao diện siêu gọn nhẹ.
+  - **📶 Ba Chế Độ Kết Nối Chuẩn Thực Tế Trong Tab `Mã QR`**:
+    1. **`Chung Wi-Fi` (0 tốn data)**: Hiện ngay 1 mã QR + link nội bộ cho các máy dùng chung mạng Wi-Fi.
+    2. **`Phát Wi-Fi` cá nhân (0 tốn data)**: Nhận diện chuẩn Điểm phát Wi-Fi cá nhân HyperOS (*kể cả Dual-AP*) và hiện **1 mã QR Vào phòng duy nhất** — máy người quen tự bắt lại sóng chỉ cần quét đúng 1 mã (máy mới chỉ việc nối Wi-Fi cá nhân rồi quét QR).
+    3. **`Từ xa` (4G/5G / Khác mạng — Có QR & Link HTTPS, tốn data)**: Tự mở đường truyền HTTPS tạm thời (*qua SSH Reverse Tunnel*) tạo **1 mã QR + 1 đường link công khai** gửi qua Zalo/Messenger; máy khác dùng 4G/5G hay Wi-Fi khác quét hoặc bấm link là **vào thẳng phòng ngay trong 1 bước** *(kèm nút `📋 Chép`, `📤 Gửi` và `✕ Ngắt đường truyền từ xa`)*.
 - **v2.0.3** *(Tinh Gọn Hiển Thị `N mục` & 1 Khung QR Tự Chuyển Thông Minh Ở Mục Mạng Khách)*:
   - **🧹 Dọn Sạch Đầu Danh Sách Đã Chọn**: Xóa bỏ dòng `📡 Phòng trực tiếp` và dòng chữ nhỏ `🟢 ... · Bấm ⋮ xem QR` ở dưới — nay chỉ hiển thị gọn đúng số lượng (**`1 mục`**, **`5 mục`**...) bên cạnh 2 nút `+ Thêm` & `✕ Dọn`.
   - **⚡ Mạng Khách Chỉ Còn 1 Khung QR Duy Nhất (Bỏ Sạch B1/B2 & Nút Chuyển)**:
