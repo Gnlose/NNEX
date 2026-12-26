@@ -22,7 +22,7 @@
 | 🔔 **Fix TB 1 Nhấn · Full Quyền & TB Nổi** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng**: có nút **`🔔 Nổi`** ngay kế bên nút **Cấp Full Quyền 1 Nhấn** của từng app, nút **`🔔 DS TB Nổi`** tổng HyperOS, tự đánh thức ADB không dây & công tắc **Tự tắt ADB & Thoát app** cho VNeID. |
 | 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
-| 📡 **Chia Sẻ Du Lịch (2 Thẻ Nhận/Gửi & Chạm NFC)** | Gửi **Ảnh & Video Gốc 100%** qua **Trạm Wi-Fi Du Lịch 0 mạng**, quét QR hoặc **Chạm NFC để nhận** (iPhone XS+ & Android NFC). Web sáng trắng tối giản: khoảng trắng trên xem & chọn ảnh 4 cột (chạm xem lướt qua lại, ấn giữ tích chọn + **`Chọn tất cả`**), bên dưới là 2 thẻ màu **`Nhận`** / **`Gửi`**. |
+| 📡 **Chia Sẻ Du Lịch (App & Web Sáng Trắng · 2 Thẻ Nhận/Gửi · NFC)** | Tinh gọn giao diện Chia sẻ nhanh trong app đồng bộ sáng trắng tối giản như trang Web: 2 thẻ lớn **`Nhận`** (Xanh dương) / **`Gửi`** (Xanh ngọc) bên dưới, menu **`⋮`** gọn sạch, hỗ trợ **Ảnh/Video Gốc 100%**, **Trạm Wi-Fi 0 mạng**, QR & **Chạm NFC để nhận**. |
 | ⭕ **Circle to Search & Dịch Cuộn v2 (0.1s)** | Giao diện Kính Lỏng Aurora, đè giữ cạnh đáy mở Circle to Search + **Dịch cuộn v2 biên mờ mềm sắc nét**, giữ nóng phiên chụp **`0.1s` không hỏi lại quyền** (tự ngắt sạch sau 10 phút / khi bật Chế độ VNeID) + kiểm tra Trợ lý Google. |
 | 🎙️ **Giọng Nói 1 Chạm & Hiệu Ứng 120fps** | Tối ưu sẵn 1 chạm cho mọi môi trường (tự lọc ồn **GTCRN** + khuếch đại linh hoạt **7.5×**) kèm 7 hiệu ứng 120fps (Cỏ 4 lá, Tuyết, Hoa rơi...). |
 | 📦 **Quản Lý App · NNEX Shell · Backup QR** | Hợp nhất Gỡ rác Xiaomi CN, Đóng băng (Sao lưu/Rã đông), Kho App SHA-256, Trạm lệnh **NNEX Shell** (UID 2000) & **Sao lưu v1.8 chuyển máy mới bằng mã QR Wi-Fi trong 3 giây**. |
@@ -44,6 +44,12 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.9.3** *(Thiết Kế Lại Màn Chia Sẻ Nhanh Trong App Tối Giản Sáng Trắng Như Trang Web — 2 Thẻ Nhận / Gửi & Menu ⋮)*:
+  - **🎨 Màn Hình Chia Sẻ Nhanh Sáng Trắng Tối Giản Đồng Bộ 100% Với Web**: Loại bỏ hoàn toàn bố cục nhiều hàng nút rối mắt cũ — chuyển sang nền sáng trắng `#FFFFFF` thanh thoát với khoảng trống phía trên rõ ràng và **2 thẻ lớn nổi bật ở cạnh dưới**: **`Nhận`** *(Xanh dương gradient)* & **`Gửi`** *(Xanh ngọc gradient)*.
+  - **🧭 Luồng Thao Tác 1 Chạm Siêu Gọn**:
+    - Chạm thẻ **`Nhận`**: Mở ngay Radar nhận Quick Share Android + nút **`📲 Chạm NFC để nhận ảnh / video`** + lối tắt Mở thư mục đã nhận.
+    - Chạm thẻ **`Gửi`**: Mở chọn **`🖼️ Ảnh & Video Gốc 100%`** (kèm menu **`+ Khác`** cho Tệp / Thư mục / APK / Clipboard) + thẻ mã QR + Trạm Wi-Fi 0 mạng + **Chạm lưng NFC**.
+  - **⋮ Gom Gọn Tiện Ích Phụ**: Đưa *Lịch sử chia sẻ*, *Đổi tên thiết bị*, *Ghim Control Center*, *Tạo QR Hotspot thủ công* và *Mở Cài đặt Hotspot* vào đúng 1 nút **`⋮`** ở góc trên phải.
 - **v1.9.2** *(Web Sáng Trắng 2 Thẻ Nhận/Gửi Chống Cache · Khoảng Trắng Trên Xem & Chọn Ảnh + Chạm NFC Để Nhận)*:
   - **🖼️ Web Chia Sẻ Phong Cách Tối Giản Sáng Trắng & 2 Thẻ `Nhận` / `Gửi` Độc Đáo**: Khi máy khác quét QR hoặc chạm NFC, vùng trắng phía trên dành trọn để xem & chọn lưới ảnh 4 cột (không hiện ngày giờ hay khung gửi chữ rườm rà), phía dưới là 2 thẻ lớn bo góc nổi bật **`Nhận`** *(Xanh dương)* và **`Gửi`** *(Xanh ngọc)* thay thế hoàn toàn bố cục cũ; kèm mã phiên **`/?v=` + header chống cache** giúp Safari / Chrome luôn tải đúng giao diện mới nhất.
   - **👆 Thao Tác Chuẩn Album Trên Cả `Nhận` & `Gửi`**: Chạm **1 lần** mở xem toàn màn hình hỗ trợ **lướt ngón tay trái/phải qua lại** xem ảnh trước/sau mượt mà; **ấn đè giữ** vào ảnh (đã chặn popup mặc định của Safari) để bật dấu tích tròn xanh + nút **`Chọn tất cả`** rồi bấm **Nhận** (lưu thẳng Album Ảnh iPhone / tải về Android) hoặc **Gửi** (mở Album máy khách chọn ảnh gửi ngược về máy tạo mã).
