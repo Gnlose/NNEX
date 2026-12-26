@@ -22,7 +22,7 @@
 | 🔔 **Fix TB 1 Nhấn · Full Quyền & TB Nổi** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng**: có nút **`🔔 Nổi`** ngay kế bên nút **Cấp Full Quyền 1 Nhấn** của từng app, nút **`🔔 DS TB Nổi`** tổng HyperOS, tự đánh thức ADB không dây & công tắc **Tự tắt ADB & Thoát app** cho VNeID. |
 | 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
-| 📡 **Phòng Chia Sẻ Trực Tiếp v2.3.4 (Lưu Thẳng Albums iPhone 0 Data Qua Phím Tắt · `Chọn ↔ Bỏ chọn` · Xem Ảnh Sạch)** | Bổ sung **`⚡ Phím tắt NNEX Luu Album` (`/batch-urls`)** giúp iPhone qua Wi-Fi nội bộ `0 data` lưu thẳng hàng loạt 1–100+ ảnh/video vào **Albums**; đồng bộ `Chọn ↔ Bỏ chọn` tại chỗ + bấm `Nhận` lưu thẳng và xem ảnh tràn viền 100%! |
+| 📡 **Phòng Chia Sẻ Trực Tiếp v2.3.5 (Gọn Sạch Tối Đa · `Chọn ↔ Bỏ chọn` Tại Chỗ · Xem Ảnh Tràn Viền)** | Gỡ bỏ hoàn toàn phần Phím tắt iPhone rườm rà; giữ giao diện App & Web đồng bộ tinh gọn với bộ 3 nút `+ Thêm · Chọn ↔ Bỏ chọn · Xóa`, nút `Tất cả ▾`, trình xem ảnh sạch 100% và Quick Share trong `⋮`! |
 | ⭕ **Circle to Search & Dịch Cuộn v2 (0.1s)** | Giao diện Kính Lỏng Aurora, đè giữ cạnh đáy mở Circle to Search + **Dịch cuộn v2 biên mờ mềm sắc nét**, giữ nóng phiên chụp **`0.1s` không hỏi lại quyền** (tự ngắt sạch sau 10 phút / khi bật Chế độ VNeID) + kiểm tra Trợ lý Google. |
 | 🎙️ **Giọng Nói 1 Chạm & Hiệu Ứng 120fps** | Tối ưu sẵn 1 chạm cho mọi môi trường (tự lọc ồn **GTCRN** + khuếch đại linh hoạt **7.5×**) kèm 7 hiệu ứng 120fps (Cỏ 4 lá, Tuyết, Hoa rơi...). |
 | 📦 **Quản Lý App · NNEX Shell · Backup QR** | Hợp nhất Gỡ rác Xiaomi CN, Đóng băng (Sao lưu/Rã đông), Kho App SHA-256, Trạm lệnh **NNEX Shell** (UID 2000) & **Sao lưu v1.8 chuyển máy mới bằng mã QR Wi-Fi trong 3 giây**. |
@@ -44,6 +44,9 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v2.3.5** *(Gỡ Bỏ Phím Tắt iPhone — Giữ Giao Diện Web Siêu Gọn Tối Giản)*:
+  - **🧹 Gỡ Bỏ Hoàn Toàn Tính Năng Phím Tắt iPhone**: Xóa nút `⚡ Phím tắt`, bảng hướng dẫn Phím tắt và endpoint `/batch-urls` để trang Web Chia sẻ nhanh tinh gọn, nhẹ và dễ dùng cho mọi người.
+  - **📱 Giữ Trọn Bộ Tính Năng Tinh Gọn v2.3.3**: Bộ 3 nút `+ Thêm · Chọn ↔ Bỏ chọn · Xóa` tại chỗ, nút lọc thiết bị `Tất cả ▾`, trình xem ảnh toàn màn hình 3 khung lướt mượt sạch 100% không che chữ/nút, Android lưu thẳng `DCIM/Camera` và iPhone hỗ trợ ấn giữ `Lưu vào Ảnh` *(1 ảnh)* / tải về Tệp *(nhiều ảnh)* / Từ xa `https://`.
 - **v2.3.4** *(Lưu Thẳng Albums iPhone 0 Data Qua Phím Tắt `NNEX Luu Album` + API `/batch-urls`)*:
   - **⚡ Tích Hợp Phím Tắt iPhone (`NNEX Luu Album` · 0 Tốn Data)**: Giải quyết triệt để giới hạn Safari trên `http://` — tạo 1 lần duy nhất Phím tắt 4 bước ngay theo hướng dẫn trên Web NNEX, từ sau chọn hàng chục ảnh/video và bấm **`Nhận`** (hoặc **`⚡ Phím tắt`**) là iPhone tự tải nguyên lô qua Wi-Fi nội bộ và **lưu thẳng vào Albums (Gần đây)**!
   - **🔗 Endpoint `GET /batch-urls` Siêu Nhanh**: Tự động gom danh sách link tải gốc theo từng ảnh đã chọn *(kèm công tắc "Tự chạy Phím tắt khi bấm Nhận", giữ nguyên tùy chọn ấn giữ Lưu vào Ảnh cho 1 ảnh và Tải vào Tệp → Tải về nếu không dùng Phím tắt)*.
