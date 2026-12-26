@@ -2,7 +2,7 @@
 
 # 🏝️ NNEX — Trợ Lý Toàn Diện Cho Xiaomi HyperOS Nội Địa
 
-**Việt hóa toàn máy · Đảo Động Tạm dừng/Đếm tiếp + Hẹn giờ & Lịch họp · Dịch cuộn 0.1s biên mềm · Bật Thông báo nổi 1 chạm · Ghi chú Giọng nói Offline 🎙️ · Fix HyperOS 5-in-1**
+**Việt hóa toàn máy · Web Album OLED 2 tab Nhận/Gửi & Chạm NFC · Đảo Động Tạm dừng/Đếm tiếp + Hẹn giờ & Lịch họp · Dịch cuộn 0.1s biên mềm · Bật TB nổi 1 chạm · Ghi chú Giọng nói Offline 🎙️**
 
 [![Latest Release](https://img.shields.io/github/v/release/Gnlose/NNEX?style=for-the-badge&color=00E676&label=Phi%C3%AAn%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t)](https://github.com/Gnlose/NNEX/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%20--%2017%20(arm64--v8a)-0084FF?style=for-the-badge)](https://github.com/Gnlose/NNEX/releases/latest)
@@ -22,7 +22,7 @@
 | 🔔 **Fix TB 1 Nhấn · Full Quyền & TB Nổi** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng**: có nút **`🔔 Nổi`** ngay kế bên nút **Cấp Full Quyền 1 Nhấn** của từng app, nút **`🔔 DS TB Nổi`** tổng HyperOS, tự đánh thức ADB không dây & công tắc **Tự tắt ADB & Thoát app** cho VNeID. |
 | 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
-| 📡 **Chia Sẻ Du Lịch (Lưới Ảnh & Lưu Album iOS)** | Gửi **Ảnh & Video Gốc 100%** qua **Trạm Wi-Fi Du Lịch 0 mạng** (2 mã QR); trang Web trên iPhone có **Lưới ảnh/video thu nhỏ (Thumbnail Grid)** kèm nút **📲 Lưu thẳng vào Album Ảnh iPhone** 1 chạm. |
+| 📡 **Chia Sẻ Du Lịch (2 Thẻ Nhận/Gửi & Chạm NFC)** | Gửi **Ảnh & Video Gốc 100%** qua **Trạm Wi-Fi Du Lịch 0 mạng**, quét QR hoặc **Chạm NFC để nhận** (iPhone XS+ & Android NFC). Web sáng trắng tối giản: khoảng trắng trên xem & chọn ảnh 4 cột (chạm xem lướt qua lại, ấn giữ tích chọn + **`Chọn tất cả`**), bên dưới là 2 thẻ màu **`Nhận`** / **`Gửi`**. |
 | ⭕ **Circle to Search & Dịch Cuộn v2 (0.1s)** | Giao diện Kính Lỏng Aurora, đè giữ cạnh đáy mở Circle to Search + **Dịch cuộn v2 biên mờ mềm sắc nét**, giữ nóng phiên chụp **`0.1s` không hỏi lại quyền** (tự ngắt sạch sau 10 phút / khi bật Chế độ VNeID) + kiểm tra Trợ lý Google. |
 | 🎙️ **Giọng Nói 1 Chạm & Hiệu Ứng 120fps** | Tối ưu sẵn 1 chạm cho mọi môi trường (tự lọc ồn **GTCRN** + khuếch đại linh hoạt **7.5×**) kèm 7 hiệu ứng 120fps (Cỏ 4 lá, Tuyết, Hoa rơi...). |
 | 📦 **Quản Lý App · NNEX Shell · Backup QR** | Hợp nhất Gỡ rác Xiaomi CN, Đóng băng (Sao lưu/Rã đông), Kho App SHA-256, Trạm lệnh **NNEX Shell** (UID 2000) & **Sao lưu v1.8 chuyển máy mới bằng mã QR Wi-Fi trong 3 giây**. |
@@ -44,6 +44,10 @@
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
 
+- **v1.9.2** *(Web Sáng Trắng 2 Thẻ Nhận/Gửi Chống Cache · Khoảng Trắng Trên Xem & Chọn Ảnh + Chạm NFC Để Nhận)*:
+  - **🖼️ Web Chia Sẻ Phong Cách Tối Giản Sáng Trắng & 2 Thẻ `Nhận` / `Gửi` Độc Đáo**: Khi máy khác quét QR hoặc chạm NFC, vùng trắng phía trên dành trọn để xem & chọn lưới ảnh 4 cột (không hiện ngày giờ hay khung gửi chữ rườm rà), phía dưới là 2 thẻ lớn bo góc nổi bật **`Nhận`** *(Xanh dương)* và **`Gửi`** *(Xanh ngọc)* thay thế hoàn toàn bố cục cũ; kèm mã phiên **`/?v=` + header chống cache** giúp Safari / Chrome luôn tải đúng giao diện mới nhất.
+  - **👆 Thao Tác Chuẩn Album Trên Cả `Nhận` & `Gửi`**: Chạm **1 lần** mở xem toàn màn hình hỗ trợ **lướt ngón tay trái/phải qua lại** xem ảnh trước/sau mượt mà; **ấn đè giữ** vào ảnh (đã chặn popup mặc định của Safari) để bật dấu tích tròn xanh + nút **`Chọn tất cả`** rồi bấm **Nhận** (lưu thẳng Album Ảnh iPhone / tải về Android) hoặc **Gửi** (mở Album máy khách chọn ảnh gửi ngược về máy tạo mã).
+  - **📶 Thêm Phương Thức Chạm NFC Để Nhận (`Host Card Emulation` + `NFC Reader`)**: Cho phép **chạm mặt lưng NFC** (hỗ trợ cả iPhone có đọc NFC nền & điện thoại Android NFC) để mở thẳng Web ngay lập tức, kèm nút **`📲 Chạm NFC để nhận`** ngay trong *Chia sẻ nhanh* để máy Android nhận chạm trực tiếp không cần quét QR. Hỗ trợ luôn **HTTP `206 Partial Content`** giúp xem lướt video 4K mượt trên Safari.
 - **v1.9.0** *(Đảo Động Tạm dừng/Đếm tiếp đúng giây còn lại + Hẹn giờ & Lịch họp, Bật Thông báo nổi 1 chạm kế bên Cấp Full Quyền, Dịch cuộn v2 mở 0.1s & Ghi chú Giọng nói Offline trên Widget)*:
   - **🏝️ Đảo Động Tạm dừng đếm khi mở Popup & Vuốt lên đếm tiếp đúng số giây còn lại**: Khi chọn hẹn giờ ẩn `2s / 5s / 10s`, chạm vào Đảo mở popup nổi sẽ **tạm dừng (đóng băng)** đồng hồ đếm ngược để bạn đọc/trả lời thoải mái; khi vuốt thông báo nổi lên thu về Đảo sẽ **tự đếm tiếp đúng phần giây còn lại** (ví dụ chọn `5s`, đã hiện `2s` mới chạm mở → vuốt lên chỉ đếm tiếp đúng `3s` rồi ẩn, không đếm lại từ đầu; đệm tối thiểu `1s` cho mượt hiệu ứng; có tin nhắn mới khi đang mở popup tự nạp lại đủ thời gian).
   - **⏱️ Đảo Đếm ngược / Bấm giờ, Hẹn giờ nhanh & Lịch họp 2 cánh**: Tự động bắt Bộ đếm ngược / Bấm giờ của Đồng hồ Xiaomi & Google Clock (không chen vào báo thức rung chuông) và nhắc lịch Google Calendar / Xiaomi Calendar / Outlook lên Đảo 2 cánh; bổ sung thẻ **Hẹn giờ nhanh Đảo Động (`1p · 3p · 5p · 15p · Tùy chọn`)** chạy giây `mm:ss` trực tiếp ngay trên Đảo.
