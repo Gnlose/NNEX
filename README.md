@@ -18,7 +18,7 @@
 
 | Nhóm | Tính năng chính |
 | :--- | :--- |
-| 🏝️ **Đảo Động HyperIsland Pro v4** | Promoted Ongoing 2 cánh quanh camera nốt ruồi: tin nhắn, OTP, Bank, Đặt xe Xanh SM/Be/Grab, Shopee/TikTok, **Đếm ngược / Bấm giờ + Hẹn giờ nhanh (`1p/3p/5p/15p`) & Lịch họp**, **Đảo Phòng Chia sẻ nhanh** *(báo số máy & ảnh mới)*, **Hiệu ứng Tai nghe Bluetooth 3D chuẩn gốc `224×134dp`** *(bung gọn dưới thanh trạng thái + thẻ ngọc trai xoay 3D → thu gọn `[Tai nghe | % pin]`; lọc chặt CHỈ nhận Tai nghe không dây)* & **Tạm dừng đếm khi mở popup — vuốt thu lên đếm tiếp đúng giây còn lại**. |
+| 🏝️ **Đảo Động HyperIsland Pro v4** | Promoted Ongoing 2 cánh quanh camera nốt ruồi: tin nhắn, OTP, Bank, Đặt xe Xanh SM/Be/Grab, Shopee/TikTok, **Đếm ngược / Bấm giờ + Hẹn giờ nhanh (`1p/3p/5p/15p`) & Lịch họp**, **Đảo Phòng Chia sẻ nhanh** *(báo số máy & ảnh mới)*, **Hiệu ứng Tai nghe Bluetooth 3D dạng bầu bo tròn `~64% × 4:3`** *(giữ nguyên thẻ ngọc trai trắng xoay 3D gốc nằm gọn dưới thanh trạng thái → thu gọn `[Tai nghe | % pin]`; lọc chặt CHỈ nhận Tai nghe không dây)* & **Tạm dừng đếm khi mở popup — vuốt thu lên đếm tiếp đúng giây còn lại**. |
 | 🔔 **Fix TB 1 Nhấn · Full Quyền & TB Nổi** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng**: có nút **`🔔 Nổi`** ngay kế bên nút **Cấp Full Quyền 1 Nhấn** của từng app, nút **`🔔 DS TB Nổi`** tổng HyperOS, tự đánh thức ADB không dây & công tắc **Tự tắt ADB & Thoát app** cho VNeID. |
 | 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
@@ -43,6 +43,9 @@
 ---
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
+
+- **v2.4.4** *(Đổi Khung Đen Ngoài Sang Dạng Bầu Bo Tròn `~64% × 4:3` — Giữ Nguyên Hiệu Ứng Xoay Thẻ 3D Gốc)*:
+  - **⚫ Dáng Bầu Bo Tròn Siêu Mượt**: Giữ nguyên hoàn toàn vị trí nằm gọn dưới thanh trạng thái (`BT / 5G / 4G / Wi-Fi`), thẻ ngọc trai trắng xoay 3D 360° + dấu `✓` trắng bên dưới và lọc chặt chỉ nhận Tai nghe không dây như `v2.4.3`, chỉ nâng cấp khung đen ngoài sang dáng bầu bo tròn cân đối `~64%` chiều ngang × tỉ lệ `4:3` (`cornerRadius = 0.44 * H`).
 
 - **v2.4.3** *(Khôi Phục Đúng Hiệu Ứng Tai Nghe 3D Gốc — Chỉ Lọc Chặt Khi Kết Nối Tai Nghe Không Dây)*:
   - **🎧 Giữ Nguyên 100% Hiệu Ứng Xoay Thẻ 3D Gốc (`224×134dp`)**: Khung đen gọn dưới thanh trạng thái + thẻ ngọc trai sáng xoay 3D + dấu `✓` trắng rồi thu lên `[Tai nghe | % pin]` như bản `v2.3.5` ổn định nhất, không bị đè thanh trạng thái `4G/5G` và không bật hiệu ứng cạnh viền.
