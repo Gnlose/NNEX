@@ -2,7 +2,7 @@
 
 # 🏝️ NNEX — Trợ Lý Toàn Diện Cho Xiaomi HyperOS Nội Địa
 
-**Việt hóa toàn máy · Đảo Động HyperIsland Pro v4 (Tai nghe 3D kiểu Dynamic Island ~3.2s · Đảo Phòng Chia sẻ) · Phòng Chia Sẻ Trực Tiếp Đa Thiết Bị 1 Mã QR · Dịch cuộn 0.1s biên mềm · Bật TB nổi 1 chạm · Ghi chú Giọng nói Offline 🎙️**
+**Việt hóa toàn máy · Đảo Động HyperIsland Pro v4 (Bầu đen Tai nghe 3D 360° không thẻ · Tự ẩn 4G/5G · Đảo Phòng Chia sẻ) · Phòng Chia Sẻ Trực Tiếp Đa Thiết Bị 1 Mã QR · Dịch cuộn 0.1s biên mềm · Bật TB nổi 1 chạm · Ghi chú Giọng nói Offline 🎙️**
 
 [![Latest Release](https://img.shields.io/github/v/release/Gnlose/NNEX?style=for-the-badge&color=00E676&label=Phi%C3%AAn%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t)](https://github.com/Gnlose/NNEX/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%20--%2017%20(arm64--v8a)-0084FF?style=for-the-badge)](https://github.com/Gnlose/NNEX/releases/latest)
@@ -18,7 +18,7 @@
 
 | Nhóm | Tính năng chính |
 | :--- | :--- |
-| 🏝️ **Đảo Động HyperIsland Pro v4** | Promoted Ongoing 2 cánh quanh camera nốt ruồi: tin nhắn, OTP, Bank, Đặt xe Xanh SM/Be/Grab, Shopee/TikTok, **Đếm ngược / Bấm giờ + Hẹn giờ nhanh (`1p/3p/5p/15p`) & Lịch họp**, **Đảo Phòng Chia sẻ nhanh** *(báo số máy & ảnh mới)*, **Hiệu ứng Tai nghe không dây 3D kiểu Dynamic Island (~3.2s)** *(bám nốt ruồi bung bầu `~64%` màn hình 4:3 + thẻ tối sang trọng & ✓ → xoay 3D thu sang cánh trái + % pin xanh lá bên phải; lọc chặt chỉ tai nghe không dây)* & **Tạm dừng đếm khi mở popup — vuốt thu lên đếm tiếp đúng giây còn lại**. |
+| 🏝️ **Đảo Động HyperIsland Pro v4** | Promoted Ongoing 2 cánh quanh camera nốt ruồi: tin nhắn, OTP, Bank, Đặt xe Xanh SM/Be/Grab, Shopee/TikTok, **Đếm ngược / Bấm giờ + Hẹn giờ nhanh (`1p/3p/5p/15p`) & Lịch họp**, **Đảo Phòng Chia sẻ nhanh** *(báo số máy & ảnh mới)*, **Bầu đen Tai nghe không dây 3D 360° không thẻ (~60% · 4:3)** *(tự ẩn mượt icon `4G/5G` nhờ Đảo HyperOS ẩn, xoay 3D 360° + `✓` rồi thu mượt sang `[Tai nghe | % pin]`; lọc chặt chỉ tai nghe không dây)* & **Tạm dừng đếm khi mở popup — vuốt thu lên đếm tiếp đúng giây còn lại**. |
 | 🔔 **Fix TB 1 Nhấn · Full Quyền & TB Nổi** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng**: có nút **`🔔 Nổi`** ngay kế bên nút **Cấp Full Quyền 1 Nhấn** của từng app, nút **`🔔 DS TB Nổi`** tổng HyperOS, tự đánh thức ADB không dây & công tắc **Tự tắt ADB & Thoát app** cho VNeID. |
 | 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
@@ -43,6 +43,11 @@
 ---
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
+
+- **v2.4.2** *(Tai Nghe 3D Xoay 360° Không Thẻ Như Bản Gốc · Tự Ẩn `4G/5G` Khỏi Bị Che · Thu Mượt Về Đảo `[Tai nghe | % pin]`)*:
+  - **🎧 Bỏ Thẻ — Xoay Tai Nghe 3D 360° Trực Tiếp Trên Bầu Đen `4:3`**: Giữ nguyên khung bầu đen bo tròn `~60%` bề ngang *(dáng bầu ngang `4:3`)* và xoay **360° trục dọc 3D** hình tai nghe trực tiếp trên nền đen `#000000` kèm dấu `✓` trắng bên dưới *(nhấn giữ để tạm dừng xem lâu, vuốt lên để đóng ngay)*.
+  - **🪄 Tự Ẩn Mượt `4G / 5G` Trên Thanh Trạng Thái**: Ngay lúc bầu đen bung ra, NNEX gọi một viên Đảo tàng hình của HyperOS để chính hệ thống **làm mờ ẩn `4G/5G`** *(hiệu ứng không còn bị chữ `4G/5G` đè lên nữa)*, sau đó khi thu về cánh trái sẽ bàn giao êm mượt ngay sang `[Tai nghe | % pin]` rồi trả lại `4G/5G` tự nhiên.
+  - **🔍 Giữ Lọc Chặt Chỉ Tai Nghe Không Dây & Bỏ Hiệu Ứng Viền**: Không bật với đồng hồ, loa, xe hơi; giữ sạch Đảo Phòng Chia sẻ nhanh 2 cánh.
 
 - **v2.4.1** *(Hiệu Ứng Tai Nghe Không Dây Kiểu Dynamic Island ~3.2s · Thẻ Tối Sang Trọng · Bỏ Hiệu Ứng Viền)*:
   - **🎧 Hiệu Ứng 5 Nhịp Đúng Chuẩn Dynamic Island Video**: Bám thẳng vị trí camera nốt ruồi — bung bầu đen ngang `~64%` màn hình *(dáng bầu ngang `4:3`)* + thẻ tối lật ra cùng dấu `✓` trắng → giữ ổn định → thẻ xoay 3D thu nhỏ bay sang cánh trái thanh ngang *(cánh phải hiện `%` pin xanh lá hoặc `✓`)* → tự thu biến mất êm trong `~3.2 giây` *(bỏ hiệu ứng đèn viền 4 cạnh & không bật thêm Đảo trùng lặp)*.
