@@ -2,7 +2,7 @@
 
 # 🏝️ NNEX — Trợ Lý Toàn Diện Cho Xiaomi HyperOS Nội Địa
 
-**Việt hóa toàn máy · Đảo Động HyperIsland Pro v4 (Tai nghe 3D `2/3×1/3` & 5 Hiệu Ứng 120fps) · Phòng Chia Sẻ Trực Tiếp Đa Thiết Bị 1 Mã QR · Dịch cuộn 0.1s biên mềm · Bật TB nổi 1 chạm · Ghi chú Giọng nói Offline 🎙️**
+**Việt hóa toàn máy · Đảo Động HyperIsland Pro v4 (Tai nghe 3D kiểu Dynamic Island ~3.2s · Đảo Phòng Chia sẻ) · Phòng Chia Sẻ Trực Tiếp Đa Thiết Bị 1 Mã QR · Dịch cuộn 0.1s biên mềm · Bật TB nổi 1 chạm · Ghi chú Giọng nói Offline 🎙️**
 
 [![Latest Release](https://img.shields.io/github/v/release/Gnlose/NNEX?style=for-the-badge&color=00E676&label=Phi%C3%AAn%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t)](https://github.com/Gnlose/NNEX/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%20--%2017%20(arm64--v8a)-0084FF?style=for-the-badge)](https://github.com/Gnlose/NNEX/releases/latest)
@@ -18,7 +18,7 @@
 
 | Nhóm | Tính năng chính |
 | :--- | :--- |
-| 🏝️ **Đảo Động HyperIsland Pro v4** | Promoted Ongoing 2 cánh quanh camera + **Bộ 5 Hiệu Ứng 120fps Độc Quyền**: **Tai nghe không dây 3D cỡ lớn `2/3 × 1/3` màn hình** *(lọc chặt chỉ tai nghe không dây, bỏ qua đồng hồ/loa/xe hơi)*, **Giọt lỏng tách nốt ruồi**, **Sóng Radar + Vòng % pin chạy số + Giao diện OLED/Ngọc Trai & Ảnh tai nghe riêng**, **Bụi vàng `+ Tiền về` & Tia quét OTP**, **Đèn viền 4 cạnh bo cong** & **Đảo Sóng Radar Chia sẻ nhanh** — kèm Tạm dừng đếm khi chạm mở popup & vuốt thu lên đếm tiếp đúng giây còn lại. |
+| 🏝️ **Đảo Động HyperIsland Pro v4** | Promoted Ongoing 2 cánh quanh camera nốt ruồi: tin nhắn, OTP, Bank, Đặt xe Xanh SM/Be/Grab, Shopee/TikTok, **Đếm ngược / Bấm giờ + Hẹn giờ nhanh (`1p/3p/5p/15p`) & Lịch họp**, **Đảo Phòng Chia sẻ nhanh** *(báo số máy & ảnh mới)*, **Hiệu ứng Tai nghe không dây 3D kiểu Dynamic Island (~3.2s)** *(bám nốt ruồi bung bầu `~64%` màn hình 4:3 + thẻ tối sang trọng & ✓ → xoay 3D thu sang cánh trái + % pin xanh lá bên phải; lọc chặt chỉ tai nghe không dây)* & **Tạm dừng đếm khi mở popup — vuốt thu lên đếm tiếp đúng giây còn lại**. |
 | 🔔 **Fix TB 1 Nhấn · Full Quyền & TB Nổi** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng**: có nút **`🔔 Nổi`** ngay kế bên nút **Cấp Full Quyền 1 Nhấn** của từng app, nút **`🔔 DS TB Nổi`** tổng HyperOS, tự đánh thức ADB không dây & công tắc **Tự tắt ADB & Thoát app** cho VNeID. |
 | 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
@@ -43,6 +43,11 @@
 ---
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
+
+- **v2.4.1** *(Hiệu Ứng Tai Nghe Không Dây Kiểu Dynamic Island ~3.2s · Thẻ Tối Sang Trọng · Bỏ Hiệu Ứng Viền)*:
+  - **🎧 Hiệu Ứng 5 Nhịp Đúng Chuẩn Dynamic Island Video**: Bám thẳng vị trí camera nốt ruồi — bung bầu đen ngang `~64%` màn hình *(dáng bầu ngang `4:3`)* + thẻ tối lật ra cùng dấu `✓` trắng → giữ ổn định → thẻ xoay 3D thu nhỏ bay sang cánh trái thanh ngang *(cánh phải hiện `%` pin xanh lá hoặc `✓`)* → tự thu biến mất êm trong `~3.2 giây` *(bỏ hiệu ứng đèn viền 4 cạnh & không bật thêm Đảo trùng lặp)*.
+  - **🖤 Thẻ Tối Sang Trọng Phản Ánh Sáng Mịn**: Hiển thị ảnh tai nghe 3D sắc nét, tên thiết bị gọn trên góc trên và `%` pin tinh tế — nhấn giữ để xem lâu hoặc vuốt lên để thu gọn tức thì.
+  - **🔍 Lọc Chặt Chỉ Nhận Tai Nghe Không Dây + Đảo Phòng Chia Sẻ**: Chỉ hiện cho Tai nghe không dây *(bỏ qua hoàn toàn đồng hồ, loa, xe hơi, bàn phím...)* và giữ Đảo 2 cánh gọn sạch cho Phòng Chia sẻ nhanh.
 
 - **v2.4.0** *(Đảo Động HyperIsland Pro v4 — Lọc Chặt Chỉ Tai Nghe Không Dây · Thẻ 3D Cỡ Lớn `2/3 × 1/3` · Trọn Bộ 5 Hiệu Ứng 120fps Độc Quyền)*:
   - **🎧 Lọc Chặt Chỉ Nhận Tai Nghe Không Dây (Earbuds / Headphones)**: Kết hợp nghe profile âm thanh `BluetoothA2dp` / `BluetoothHeadset` và kiểm tra lớp thiết bị + danh sách nhận diện — bỏ qua hoàn toàn Đồng hồ, Vòng đeo tay, Loa Bluetooth, Ô tô, Bàn phím/Chuột/Tay cầm cho **cả thẻ 3D lẫn viên thuốc Đảo Bluetooth**.
