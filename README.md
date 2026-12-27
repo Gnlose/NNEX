@@ -2,7 +2,7 @@
 
 # 🏝️ NNEX — Trợ Lý Toàn Diện Cho Xiaomi HyperOS Nội Địa
 
-**Việt hóa toàn máy · Phòng Chia Sẻ Trực Tiếp Đa Thiết Bị 1 Mã QR (App & Web Live) · Đảo Động Tạm dừng/Đếm tiếp + Hẹn giờ & Lịch họp · Dịch cuộn 0.1s biên mềm · Bật TB nổi 1 chạm · Ghi chú Giọng nói Offline 🎙️**
+**Việt hóa toàn máy · Đảo Động HyperIsland Pro v4 (Tai nghe 3D `2/3×1/3` & 5 Hiệu Ứng 120fps) · Phòng Chia Sẻ Trực Tiếp Đa Thiết Bị 1 Mã QR · Dịch cuộn 0.1s biên mềm · Bật TB nổi 1 chạm · Ghi chú Giọng nói Offline 🎙️**
 
 [![Latest Release](https://img.shields.io/github/v/release/Gnlose/NNEX?style=for-the-badge&color=00E676&label=Phi%C3%AAn%20b%E1%BA%A3n%20m%E1%BB%9Bi%20nh%E1%BA%A5t)](https://github.com/Gnlose/NNEX/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%20--%2017%20(arm64--v8a)-0084FF?style=for-the-badge)](https://github.com/Gnlose/NNEX/releases/latest)
@@ -18,7 +18,7 @@
 
 | Nhóm | Tính năng chính |
 | :--- | :--- |
-| 🏝️ **Đảo Động HyperIsland Pro v3** | Promoted Ongoing 2 cánh quanh camera nốt ruồi: tin nhắn, OTP, Bank, Đặt xe Xanh SM/Be/Grab, Giao hàng Shopee/TikTok, **Đếm ngược / Bấm giờ + Hẹn giờ nhanh (`1p/3p/5p/15p`) & Lịch họp sắp tới**, pin tai nghe 3D & **cơ chế Tạm dừng đếm khi chạm mở popup — vuốt thu lên đếm tiếp đúng số giây còn lại**. |
+| 🏝️ **Đảo Động HyperIsland Pro v4** | Promoted Ongoing 2 cánh quanh camera + **Bộ 5 Hiệu Ứng 120fps Độc Quyền**: **Tai nghe không dây 3D cỡ lớn `2/3 × 1/3` màn hình** *(lọc chặt chỉ tai nghe không dây, bỏ qua đồng hồ/loa/xe hơi)*, **Giọt lỏng tách nốt ruồi**, **Sóng Radar + Vòng % pin chạy số + Giao diện OLED/Ngọc Trai & Ảnh tai nghe riêng**, **Bụi vàng `+ Tiền về` & Tia quét OTP**, **Đèn viền 4 cạnh bo cong** & **Đảo Sóng Radar Chia sẻ nhanh** — kèm Tạm dừng đếm khi chạm mở popup & vuốt thu lên đếm tiếp đúng giây còn lại. |
 | 🔔 **Fix TB 1 Nhấn · Full Quyền & TB Nổi** | Fix hệ thống siêu gọn (đúng 1 nút `✓ Hoàn tất`) đồng bộ 2 tab với **🔑 Cấp quyền ứng dụng**: có nút **`🔔 Nổi`** ngay kế bên nút **Cấp Full Quyền 1 Nhấn** của từng app, nút **`🔔 DS TB Nổi`** tổng HyperOS, tự đánh thức ADB không dây & công tắc **Tự tắt ADB & Thoát app** cho VNeID. |
 | 🧭 **Fix HyperOS Toàn Diện (5 Mục)** | **1 chạm Fix cả 5 lỗi kinh điển HyperOS CN** *(tích hợp sẵn trong Thiết lập 5 bước & Khôi phục sau OTA)*: (1) Gọi Zalo/Messenger/Telegram sáng màn khóa (`10020/10021/10017/10008`), (2) GPS Chính xác cao + Maps Timeline, (3) **Android Auto** xe hơi, (4) **Mở Link nhảy thẳng vào App** chống Mi Browser CN, (5) **Khóa Bluetooth Đồng hồ thông minh 24/7** (Galaxy Watch / Garmin / Zepp / Mi Fitness / Huawei / Wear OS). |
 | 🌐 **Việt Hóa & Theme Kính Lỏng** | Chuyển `vi-VN` toàn máy qua ADB/Shizuku + Fix sâu Thư viện/Thời tiết/Lịch + nạp Theme `.mtz` NNEX kèm khiên chống HyperOS tự reset Theme. |
@@ -43,6 +43,16 @@
 ---
 
 ## 📦 Lịch Sử Phiên Bản Mới Nhất
+
+- **v2.4.0** *(Đảo Động HyperIsland Pro v4 — Lọc Chặt Chỉ Tai Nghe Không Dây · Thẻ 3D Cỡ Lớn `2/3 × 1/3` · Trọn Bộ 5 Hiệu Ứng 120fps Độc Quyền)*:
+  - **🎧 Lọc Chặt Chỉ Nhận Tai Nghe Không Dây (Earbuds / Headphones)**: Kết hợp nghe profile âm thanh `BluetoothA2dp` / `BluetoothHeadset` và kiểm tra lớp thiết bị + danh sách nhận diện — bỏ qua hoàn toàn Đồng hồ, Vòng đeo tay, Loa Bluetooth, Ô tô, Bàn phím/Chuột/Tay cầm cho **cả thẻ 3D lẫn viên thuốc Đảo Bluetooth**.
+  - **📺 Thẻ Tai Nghe 3D Cỡ Lớn `2/3 Ngang × 1/3 Dọc` Màn Hình**: Phóng lớn toàn diện với bố cục 3 tầng cân đối (Tai nghe xoay 3D 360° → Tên tai nghe & trạng thái kết nối → Vòng tròn % pin chạy số + Dấu tích ✓), nhấn giữ để xem lâu hoặc vuốt lên để đóng tức thì.
+  - **💧 5 Hiệu Ứng 120fps Độc Quyền HyperIsland**:
+    1. **Giọt Lỏng Tách Nốt Ruồi (Liquid Gooey Drop)**: Kéo dãn cổ mực đen bóng rồi tách giọt mượt từ nốt ruồi camera (và hút dính lại khi thu về).
+    2. **Nâng Cấp "Độ Cháy" Thẻ 3D**: Sóng Radar kết nối lan tỏa, ánh kính lăng kính lướt chéo theo góc xoay, vòng tròn % pin chạy mượt `0% → pin thật`, chọn **🌑 Kính Đen OLED / 🤍 Ngọc Trai Trắng** và **tự chọn ảnh tai nghe riêng** từ Thư viện.
+    3. **💰 Bụi Vàng "Ting Ting" & 🔐 Tia Quét OTP**: Hạt sáng vàng kim bắn đối xứng khi biến động số dư `+` tiền về & tia laser xanh ngọc quét qua Đảo khi có mã OTP.
+    4. **🌊 Đèn Viền 4 Cạnh Bo Cong Toàn Màn Hình (Edge Lighting 120fps)**: Ôm khít bán kính góc bo thật của màn hình với 3 chế độ **Cực quang / Màu theo App / Đôi tia ngược chiều**.
+    5. **📡 Đảo Sóng Radar Phòng Chia Sẻ Nhanh NNEX**: Hiển thị số thiết bị + số mục ngay trên Đảo khi mở phòng và nháy sóng xanh mỗi khi có người gửi ảnh mới lên phòng.
 
 - **v2.3.5** *(Gỡ Bỏ Phím Tắt iPhone — Giữ Giao Diện Web Siêu Gọn Tối Giản)*:
   - **🧹 Gỡ Bỏ Hoàn Toàn Tính Năng Phím Tắt iPhone**: Xóa nút `⚡ Phím tắt`, bảng hướng dẫn Phím tắt và endpoint `/batch-urls` để trang Web Chia sẻ nhanh tinh gọn, nhẹ và dễ dùng cho mọi người.
